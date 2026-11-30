@@ -1,0 +1,33 @@
+name: Deploy to GitHub Pages
+on:
+  push: { branches: [main, master] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: loc
+        run: |
+          P=$(find . -name package.json -not -path '*/node_modules/*' | head -1)
+          if [ -z "$P" ]; then echo "package.json not found in repo"; exit 1; fi
+          echo "dir=$(dirname "$P")" >> "$GITHUB_OUTPUT"
+      - run: npm install
+        working-directory: ${{ steps.loc.outputs.dir }}
+      - run: npm test
+        working-directory: ${{ steps.loc.outputs.dir }}
+      - run: npm run build
+        working-directory: ${{ steps.loc.outputs.dir }}
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: '${{ steps.loc.outputs.dir }}/dist' }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
