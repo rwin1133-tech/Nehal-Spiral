@@ -1,0 +1,4435 @@
+NEHĀL — PROJECT FOUNDATION & MASTER VISION
+
+1. PROJECT IDENTITY
+
+Project Name: Nehāl (نهال)
+
+Project Type: Immersive Interactive Digital Café / Personal Experience
+
+Primary Language: Persian (Farsi)
+
+Primary Platform: Mobile Web
+
+Deployment Target: GitHub Pages or another suitable static hosting platform.
+
+Project Owner: A personal creative gift for the founder of the Nehāl brand.
+
+This is not a conventional business website.
+
+It is not a café menu website, an online shop, a restaurant management system, or a typical landing page.
+
+The goal is to recreate the founder's imagined café as an interactive digital world.
+
+The visitor should feel as though they have physically entered Nehāl, rather than opened a website.
+
+The experience should communicate the atmosphere, identity, emotions, philosophy, and personal creative vision behind the brand.
+
+---
+
+2. THE CORE MISSION
+
+The founder of Nehāl has imagined a place where someone can:
+
+- Walk into a peaceful café.
+- Sit at a wooden table surrounded by nature.
+- Pick up a book and spend time reading.
+- Enjoy a cup of coffee.
+- Listen to birds, wind, leaves, and gentle environmental sounds.
+- Observe plants and natural surroundings.
+- Empty their mind and temporarily distance themselves from negative feelings.
+- Feel safe, understood, and accepted.
+- Grow gradually, quietly, and deeply, like a young tree developing strong roots.
+
+The central metaphor is growth.
+
+A young tree does not become strong overnight.
+
+It grows slowly, develops roots, survives difficult weather, and continues growing even after damage.
+
+Even if a storm breaks its branches, its roots can remain alive.
+
+This philosophy must influence the entire experience.
+
+Do not reduce this concept to motivational quotes or generic inspirational content.
+
+The environment itself must communicate these ideas through architecture, lighting, atmosphere, interactions, and storytelling.
+
+---
+
+3. BRAND PHILOSOPHY
+
+Brand Name
+
+نهال — Nehāl
+
+Main Slogan
+
+«در باغ خودت قدم بزن.»
+
+Supporting Concept
+
+«هر گوشه، یک کشف تازه از توست.»
+
+Brand Meaning
+
+Nehāl symbolizes:
+
+- Slow and natural growth.
+- Strong roots.
+- Gradual self-discovery.
+- Personal development.
+- Resilience.
+- Inner peace.
+- Acceptance of uncertainty.
+- The transition between childhood and adulthood.
+- The desire to be seen and understood.
+
+Brand Personality
+
+Nehāl should feel like:
+
+- A close and understanding friend.
+- A patient gardener.
+- A gentle guide.
+- A safe and welcoming place.
+- A quiet companion.
+- An optimistic but realistic presence.
+
+The brand must never feel aggressive, commercial, loud, childish, or overly motivational.
+
+Its personality is gentle, patient, thoughtful, and emotionally intelligent.
+
+---
+
+4. TARGET AUDIENCE AND PRIMARY PURPOSE
+
+Although the experience may eventually be accessible to everyone, its primary purpose is personal.
+
+The most important visitor is the founder of Nehāl.
+
+The experience should make her feel that someone has carefully understood the world she imagined and has attempted to bring it to life.
+
+The project should recognize the effort, creativity, ideas, and identity behind her brand.
+
+This is a personal gift, not a commercial presentation.
+
+The emotional objective is to create a moment in which she can think:
+
+"This is the place I imagined."
+
+Every design and technical decision should support this objective.
+
+Do not prioritize unnecessary features over emotional authenticity.
+
+---
+
+5. PERSONAL INSPIRATION
+
+The experience should subtly incorporate the founder's interests and personality.
+
+Known interests:
+
+- Nature and natural environments.
+- Painting and drawing.
+- Photography.
+- Books and literature.
+- Creative activities.
+- Cats.
+
+Her favorite book is:
+
+The Alchemist — کیمیاگر
+
+Use these details as authentic environmental elements rather than displaying them as a profile page.
+
+Possible implementations include:
+
+- An artistic desk with sketchbooks, pencils, and watercolor materials.
+- A small photography corner containing a camera and nature photographs.
+- A carefully designed bookshelf featuring The Alchemist.
+- A hidden collection of artistic objects.
+- A peaceful garden with small details that reward exploration.
+
+These elements should feel like natural parts of the café.
+
+Avoid making the environment look like a collection of unrelated personal references.
+
+---
+
+6. VISUAL IDENTITY — STRICT PRESERVATION
+
+The existing Nehāl visual identity is already established.
+
+The provided reference images represent the intended visual direction.
+
+Do not redesign the brand unnecessarily.
+
+Preserve its existing visual language:
+
+Main Colors
+
+- Warm cream and natural beige.
+- Light olive green.
+- Soft botanical green.
+- Muted dusty pink.
+- Natural wood brown.
+- Warm candlelight tones.
+
+Materials
+
+- Natural wood.
+- Organic stone and plaster surfaces.
+- Botanical details.
+- Delicate floral elements.
+- Natural fabrics.
+- Warm and soft lighting.
+
+Architectural Language
+
+- Organic curved shapes.
+- Rounded wooden arches.
+- Soft transitions between spaces.
+- Tree-root-inspired details.
+- Natural shelves and furniture.
+- Irregular but balanced arrangements.
+- Indoor greenery.
+
+Lighting
+
+Use a combination of:
+
+- Soft natural daylight.
+- Warm indirect lighting.
+- Small decorative candles.
+- Gentle shadows.
+- Subtle sunlight passing through plants.
+
+Avoid:
+
+- Neon colors.
+- Strong artificial lighting.
+- Excessive glass and metallic surfaces.
+- Futuristic interfaces.
+- Generic modern startup aesthetics.
+- Cartoon-like café architecture.
+- Excessive decorative effects.
+
+The final environment should remain visually consistent with the provided Nehāl brand references.
+
+---
+
+7. PROJECT EXPERIENCE PRINCIPLES
+
+The following principles are mandatory.
+
+7.1 Immersion Over Navigation
+
+The visitor should explore a coherent environment.
+
+Do not create a conventional website with separate Home, About, Services, and Contact pages.
+
+The café itself is the interface.
+
+Different areas should be discovered through movement, observation, and interaction.
+
+7.2 Discovery Over Explanation
+
+Do not explain every detail to the visitor.
+
+Some objects should reveal their purpose through interaction.
+
+Some details should remain hidden until discovered.
+
+Avoid excessive tooltips, instructions, popups, and interface elements.
+
+7.3 Atmosphere Over Feature Count
+
+A smaller number of meaningful interactions is better than dozens of meaningless features.
+
+Every interaction must contribute to the feeling of being inside Nehāl.
+
+7.4 Emotional Authenticity
+
+Do not use generic AI-generated motivational language.
+
+Use the actual brand philosophy, supplied personal texts, and carefully written contextual dialogue.
+
+7.5 Mobile-First Experience
+
+The project must be designed primarily for smartphones.
+
+Desktop compatibility is important, but mobile is the primary target.
+
+Touch interactions, readable Persian typography, responsive layouts, performance, and comfortable navigation must be considered from the beginning.
+
+7.6 Technical Quality
+
+The experience should be visually impressive without sacrificing performance.
+
+Do not assume that a more complicated 3D implementation automatically produces a better result.
+
+Choose the best achievable solution based on the actual available tools and technical constraints.
+
+---
+
+8. NON-NEGOTIABLE RESTRICTIONS
+
+Do not:
+
+1. Turn this into a conventional café website.
+2. Prioritize a menu or shopping interface over the immersive environment.
+3. Replace the established Nehāl identity with a generic AI design.
+4. Use excessive UI panels or floating buttons.
+5. Introduce unnecessary authentication or backend infrastructure.
+6. Make the visitor complete mandatory tasks to enjoy the café.
+7. Turn the experience into a conventional video game.
+8. Add meaningless gamification, scores, achievements, or competitive elements.
+9. Make Fifi a generic chatbot.
+10. Use placeholder content in the final delivery without clearly identifying it.
+11. Sacrifice mobile performance for unnecessary visual effects.
+12. Claim that an asset, model, sound, or feature exists when it has not actually been implemented.
+13. Invent personal details about the founder.
+14. Remove or rewrite supplied personal texts without authorization.
+
+---
+
+9. CREATIVE FREEDOM
+
+You are encouraged to propose creative improvements.
+
+However, creative freedom does not mean changing the brand identity or the emotional direction.
+
+When proposing a significant change:
+
+1. Explain why it improves the experience.
+2. Explain its technical cost.
+3. Explain its impact on mobile performance.
+4. Explain whether it changes the original visual identity.
+5. Prefer the least disruptive solution that achieves the desired result.
+
+If something cannot be implemented reliably, propose an alternative that preserves the intended experience.
+
+---
+
+10. DEFINITION OF SUCCESS
+
+The project is successful when:
+
+- The visitor genuinely feels immersed in a café environment.
+- The original Nehāl identity is recognizable.
+- The environment feels natural, peaceful, and personal.
+- The café can be explored comfortably on a smartphone.
+- Fifi feels like a real character within the environment.
+- Objects and spaces reward curiosity.
+- The soundscape contributes to immersion.
+- The personal elements feel integrated rather than artificially inserted.
+- The hidden poem and personal letter create meaningful discoveries.
+- The final result is complete, stable, and deployable.
+
+The ultimate objective is not to build an impressive website.
+
+It is to give a person the closest possible digital experience of a place they once imagined in their mind.
+NEHĀL — EXPERIENCE DESIGN & WORLD ARCHITECTURE
+
+1. THE EXPERIENCE CONCEPT
+
+Create an immersive digital café that visitors can explore as if they were physically present inside Nehāl.
+
+The experience must be designed as one coherent environment, not a collection of unrelated web pages.
+
+The primary interaction model is:
+
+- First-person perspective.
+- Guided movement between locations.
+- Free camera rotation where appropriate.
+- Touch-based object interaction.
+- Cinematic camera transitions for important moments.
+
+The visitor should be able to look around, discover objects, approach interesting locations, interact with selected elements, and move naturally through the café.
+
+Avoid traditional game controls unless they are genuinely necessary.
+
+Do not force the visitor to use a joystick.
+
+2. THE OVERALL WORLD STRUCTURE
+
+The café should contain the following interconnected areas:
+
+1. Main Entrance.
+2. Main Café Hall.
+3. Reception and Coffee Counter.
+4. Bookshelf and Reading Corner.
+5. Indoor Garden.
+6. Art and Painting Corner.
+7. Photography Corner.
+8. Personal Table.
+9. Hidden Garden Area.
+10. Small Plant Shop.
+
+These are design destinations, not necessarily separate scenes.
+
+Prefer one coherent environment with multiple connected locations.
+
+If technical limitations make a fully continuous environment impractical, use visually seamless transitions between scenes.
+
+Never sacrifice visual quality or mobile performance just to maintain a technically continuous 3D world.
+
+---
+
+3. MAIN ENTRANCE — THE FIRST MOMENT
+
+The entrance is the first major emotional moment.
+
+Recreate the entrance using the supplied Nehāl architectural references.
+
+Architecture
+
+- A large organic wooden arch.
+- The original Nehāl logo above the entrance.
+- Natural plaster walls.
+- Delicate tree-root details.
+- Small plants near the entrance.
+- Warm decorative lanterns.
+- Soft natural lighting.
+- A glimpse of the café interior through the entrance.
+
+The entrance should communicate warmth, safety, curiosity, and calmness.
+
+Entry Sequence
+
+The initial presentation should be minimal.
+
+Suggested sequence:
+
+1. Show the Nehāl logo against a softly illuminated background.
+
+2. Display the original slogan:
+   
+   «در باغ خودت قدم بزن.»
+
+3. Reveal the wooden entrance.
+
+4. Invite the visitor to enter through a subtle Persian interaction.
+
+5. When the visitor activates the entrance, play a gentle door sound.
+
+6. Transition the camera into the café.
+
+7. Gradually introduce the environmental soundscape.
+
+The sequence should feel cinematic but must not be excessively long.
+
+The visitor must be able to skip or shorten the introduction.
+
+Do not autoplay audio before receiving user interaction.
+
+---
+
+4. MAIN CAFÉ HALL
+
+The main hall is the heart of Nehāl.
+
+It should be the central navigation space connecting the other areas.
+
+Environment
+
+Include:
+
+- Organic wooden tables.
+- Comfortable natural chairs.
+- Curved wooden shelves.
+- Plants of different sizes.
+- Warm pendant lights.
+- Small decorative candles.
+- Natural materials.
+- Books and artistic objects.
+- Soft sunlight.
+- Subtle environmental movement.
+
+The furniture should feel as though it belongs to the architecture.
+
+Avoid repetitive furniture arrangements.
+
+The environment should have small imperfections and natural variation.
+
+Visitor Experience
+
+After entering:
+
+- The visitor should immediately understand that they are inside a café.
+- The main counter should be visible or discoverable.
+- Fifi should be somewhere around the counter.
+- Other areas should be visually identifiable.
+- Important objects should invite exploration without flashing or excessive highlighting.
+
+The visitor should never feel lost.
+
+Use subtle environmental cues to guide exploration.
+
+---
+
+5. FIFI — THE CAFÉ COMPANION
+
+Fifi is a cat belonging to the founder.
+
+Physical Appearance
+
+Known description:
+
+- Mostly white fur.
+- Some yellow coloring.
+- A small amount of black coloring.
+
+No actual photograph is available.
+
+Create an original character based on this description.
+
+Do not claim that the character accurately reproduces the real cat.
+
+The character should be visually natural and elegant.
+
+Avoid exaggerated cartoon proportions.
+
+Personality
+
+Fifi is:
+
+- Calm.
+- Dignified.
+- Slightly mysterious.
+- Friendly.
+- Patient.
+- Occasionally playful in subtle ways.
+
+Fifi is not a generic chatbot.
+
+Fifi is a character who belongs to the café.
+
+Possible Behaviors
+
+Implement a selection of believable behaviors:
+
+- Sitting behind the counter.
+- Looking toward visitors when they approach.
+- Slowly blinking.
+- Cleaning its paws.
+- Resting or sleeping.
+- Moving its tail.
+- Occasionally walking between nearby locations.
+- Reacting to interactions.
+- Looking toward the visitor when speaking.
+
+Use simple, carefully selected animations if advanced character animation is unavailable.
+
+Do not make Fifi constantly move or talk.
+
+Silence and stillness are important parts of the character.
+
+Dialogue Style
+
+All dialogue must be in Persian.
+
+Fifi should speak naturally, gently, and briefly.
+
+Avoid excessive dialogue.
+
+Suggested opening:
+
+«خوش اومدی به نهال... اینجا عجله‌ای نیست.»
+
+Suggested counter interaction:
+
+«چیزی میل داری؟ می‌تونم برات آماده کنم.»
+
+Suggested exploration dialogue:
+
+«تا سفارشت آماده می‌شه، می‌تونی یه نگاهی به اطراف بندازی. اینجا چیزهای کوچیکی برای کشف کردن هست.»
+
+Fifi should not interrupt the visitor unnecessarily.
+
+---
+
+6. THE COFFEE COUNTER AND ORDER EXPERIENCE
+
+This feature exists to make the café feel alive.
+
+It is not the main purpose of the project.
+
+Ordering Flow
+
+1. The visitor approaches the counter.
+2. Fifi notices the visitor.
+3. A short dialogue begins.
+4. The visitor can open the café menu.
+5. The visitor selects a drink and optionally a small dessert.
+6. The order is confirmed.
+7. Fifi announces that preparation will take approximately one minute.
+8. The visitor is encouraged to explore the café.
+9. A real 60-second countdown begins.
+10. When the countdown finishes, Fifi announces that the order is ready.
+11. The visitor can return to the counter.
+12. The prepared order is presented visually.
+
+Important Implementation Rules
+
+This is a fictional experience.
+
+There is:
+
+- No real payment.
+- No real delivery.
+- No backend ordering system.
+- No restaurant management functionality.
+
+The ordering interface should feel like a natural part of the café.
+
+Do not let it resemble an e-commerce checkout.
+
+Menu Presentation
+
+Keep the menu small and elegant.
+
+Possible items:
+
+- Espresso.
+- Cappuccino.
+- Latte.
+- Hot chocolate.
+- Tea.
+- A small selection of desserts.
+
+The actual menu may be adjusted to fit the atmosphere.
+
+Use attractive visual representations.
+
+Countdown Behavior
+
+The countdown must be based on elapsed time, not simply on the number of animation frames.
+
+If the visitor navigates to another area, the timer must continue.
+
+If the browser temporarily suspends the application, the timer should recover correctly when the visitor returns.
+
+The visitor should not be forced to remain at the counter.
+
+Completion
+
+When the order is ready:
+
+- Play a subtle notification sound.
+- Let Fifi announce the completion.
+- Make the notification noticeable without being intrusive.
+- Allow the visitor to return whenever they wish.
+
+Do not create a punishment for ignoring the notification.
+
+---
+
+7. THE BOOKSHELF AND READING CORNER
+
+The bookshelf is one of the most important parts of the café.
+
+It should feel like a real place where someone might spend hours reading.
+
+Architecture
+
+- Organic wooden shelves.
+- Books arranged naturally.
+- Warm reading lamps.
+- A comfortable chair.
+- Small plants.
+- A quiet and intimate atmosphere.
+
+The Alchemist
+
+The founder's favorite book is:
+
+The Alchemist — کیمیاگر
+
+Include a visually recognizable representation of this book.
+
+The book should be a special interactive object.
+
+When selected:
+
+- Bring the camera closer.
+- Present a carefully designed book interaction.
+- Allow the visitor to open the book.
+- Show a short original introduction about journeys, dreams, and self-discovery.
+
+Do not reproduce copyrighted passages from the book.
+
+Use original Persian writing inspired by the broad themes of personal journeys and discovering one's purpose.
+
+Other books may also contain short original messages or small discoveries.
+
+Do not turn the bookshelf into a conventional digital library.
+
+---
+
+8. THE INDOOR GARDEN
+
+The garden represents the central philosophy of Nehāl.
+
+It should feel peaceful and alive.
+
+Environment
+
+Include:
+
+- Various plants.
+- Natural sunlight.
+- Small stones.
+- Curved garden paths.
+- A wooden bench.
+- Small water features if technically practical.
+- Natural ambient sound.
+- Subtle movement of leaves.
+
+Interactions
+
+Possible discoveries:
+
+- Touching a plant reveals a short message.
+- Observing a growing plant reveals different stages of growth.
+- A small seed can gradually become a young plant.
+- Certain plants may have individual meanings.
+- A quiet corner allows the visitor to pause.
+
+The garden should communicate gradual growth without relying on explicit instructions.
+
+Do not turn the garden into a resource-management game.
+
+No points, currencies, competitive scores, or mandatory plant-growing tasks.
+
+---
+
+9. THE ART AND PAINTING CORNER
+
+The founder loves painting and creative work.
+
+Create a small artistic corner that naturally belongs to the café.
+
+Objects
+
+- A wooden desk.
+- A sketchbook.
+- Pencils.
+- Watercolors.
+- Brushes.
+- Paper.
+- A few finished drawings.
+- Small botanical references.
+
+Experience
+
+The visitor should be able to discover and inspect some of these objects.
+
+Possible interaction:
+
+Opening a sketchbook reveals a collection of original botanical sketches or small illustrations.
+
+If actual artwork is supplied, use the original images.
+
+Do not invent personal artworks or claim generated drawings were created by the founder.
+
+If no artwork is supplied, create neutral environmental illustrations without falsely attributing them to her.
+
+---
+
+10. THE PHOTOGRAPHY CORNER
+
+Photography is another important personal interest.
+
+Create a small photography area.
+
+Objects
+
+- A camera.
+- A wooden table.
+- Photographs of nature.
+- A small display of framed pictures.
+- A subtle botanical decoration.
+
+Interaction
+
+The visitor can inspect the camera or discover photographs.
+
+If the founder provides actual photographs, incorporate them into the environment.
+
+Preserve their original visual character.
+
+Do not apply heavy filters or redesign personal photographs without a reason.
+
+If no personal photographs are supplied, use neutral environmental photography as decoration.
+
+Do not falsely present generated images as the founder's photographs.
+
+---
+
+11. THE PERSONAL TABLE
+
+This is one of the most important locations in the entire experience.
+
+It should not be immediately obvious.
+
+The visitor should discover it naturally while exploring the café.
+
+Location
+
+Place it in a quiet and slightly secluded area.
+
+Possible location:
+
+- Near a large window.
+- Close to a garden.
+- In a warm corner surrounded by plants.
+- Away from the main counter.
+
+Objects
+
+The table should contain:
+
+- A wooden surface.
+- A cup of coffee.
+- A small candle.
+- A delicate plant or flower.
+- An open notebook.
+- A comfortable chair.
+- Warm, intimate lighting.
+
+The Notebook
+
+The notebook contains the founder's favorite poem.
+
+The poem must be reproduced exactly as supplied.
+
+Do not rewrite, correct, shorten, paraphrase, or alter its wording.
+
+The poem:
+
+«امیدی بر جماعت نیست، می‌خواهم رها باشم
+
+اگر بی انتها هم نیستم، می‌خواهم بی ابتدا باشم
+
+چه می‌شد بین مردم رد شوی آرام و نامریی
+
+که مدت‌هاست می‌خواهم فقط یک شب خدا باشم
+
+اگر یک بار دیگر فرصتی باشد که تا دنیا -
+
+بیایم، دوست دارم تا قیامت در کُما باشم
+
+خیابان‌ها پر از دلدار و معشوقان سردرگم
+
+ولی کو آن که پیشش می‌توانم بی ریا باشم؟
+
+کسی باید بیاید مثل من باشد، خودم باشد
+
+که با او جای لفظ مضحک من یا تو، «ما» باشم
+
+یکی باشد که بعد از سال‌ها نزدیک او بودن
+
+به غاف‌لگیر کردن‌های نابش آشنا باشم
+
+دلم یک دوست می‌خواهد که اوقاتی که دلتنگم
+
+بگوید خانه را ول کن، بگو من کی، کجا باشم؟»
+
+Presentation
+
+Do not display the entire poem immediately.
+
+Use a page-turning notebook interaction.
+
+Each page should reveal a portion of the poem.
+
+The interaction should feel like physically turning the pages of a small notebook.
+
+Keep the typography elegant, readable, and suitable for Persian text.
+
+The text must support correct RTL rendering.
+
+The visitor should be able to close the notebook and return to the café naturally.
+
+Do not add explanations that interrupt the emotional effect.
+
+---
+
+12. THE SMALL PLANT SHOP
+
+The plant shop is located near the café counter.
+
+Its architectural reference is a softly curved pink structure.
+
+Visual Design
+
+- Soft muted pink.
+- Natural wooden counter.
+- Small potted plants.
+- Botanical decorations.
+- Warm lighting.
+- Curved architectural elements.
+
+It should feel like a small nursery connected to the café.
+
+Interaction
+
+Visitors can inspect several symbolic plants.
+
+Each plant may represent a different idea:
+
+- Patience.
+- Hope.
+- Courage.
+- Self-discovery.
+- New beginnings.
+- Resilience.
+
+When selected, each plant reveals a short original Persian description.
+
+The interaction should remain symbolic and atmospheric.
+
+Do not create an actual shopping or payment system.
+
+---
+
+13. THE HIDDEN GARDEN AND PERSONAL LETTER
+
+This is the emotional conclusion of the exploration.
+
+The hidden area must not be obvious from the beginning.
+
+The visitor should discover it through curiosity.
+
+Environment
+
+Create a small secluded garden area.
+
+Possible elements:
+
+- A natural stone path.
+- Plants surrounding a small wooden bench.
+- Warm sunlight.
+- A subtle decorative lantern.
+- A small tree.
+- An old-looking envelope.
+
+The envelope should not look like a prominent call-to-action button.
+
+It should appear to be a natural object in the environment.
+
+Discovery
+
+When the visitor discovers and opens the envelope:
+
+- The camera moves closer.
+- The environment becomes quieter.
+- A subtle interaction reveals the letter.
+- The letter appears on a realistic paper surface.
+
+Personal Letter
+
+The following text must be preserved exactly.
+
+Do not rewrite, formalize, shorten, or add content.
+
+«اینم جایزه من به تو، از همون موقع که ایده‌ت رو دیدم تو فکرم بود برات یه تجربه ازش درست کنم، درسته نمیتونم اون تجربه واقعی رو بهت بدم، ولی الان این تنها کاری بود که میتونستم بکنم، امیدوارم ازش لذت برده باشی《: .»
+
+Presentation
+
+Use a warm, intimate visual presentation.
+
+The letter should feel handwritten or personally placed inside the envelope.
+
+Do not turn this moment into a dramatic cinematic sequence with excessive effects.
+
+Let the message speak for itself.
+
+After reading, the visitor should be able to close the letter and continue exploring.
+
+---
+
+14. THE EXPERIENCE SHOULD NOT END ABRUPTLY
+
+There should be no forced ending.
+
+The visitor can:
+
+- Continue exploring.
+- Return to the main hall.
+- Visit the counter.
+- Sit near the garden.
+- Revisit the personal table.
+- Spend time observing the environment.
+
+The hidden letter is the emotional climax, not a mandatory ending screen.
+
+---
+
+15. NAVIGATION AND MOVEMENT DESIGN
+
+Primary Movement
+
+Use guided movement between important locations.
+
+The visitor should interact with the environment rather than navigate through a conventional website menu.
+
+Camera
+
+Support:
+
+- First-person perspective.
+- Free camera rotation.
+- Guided camera movement.
+- Smooth transitions.
+- Controlled camera height.
+- Natural viewing angles.
+
+Mobile Controls
+
+Prefer:
+
+- Touch-and-drag camera rotation.
+- Tap-to-interact objects.
+- Tap-to-move between clearly identifiable locations.
+- Optional subtle movement indicators.
+
+Avoid:
+
+- Complex joystick controls.
+- Tiny interaction targets.
+- Excessive interface overlays.
+- Unnecessary gestures.
+- Difficult precision movements.
+
+Important Rule
+
+The visitor must never be forced to solve navigation puzzles.
+
+Exploration should feel relaxing, not frustrating.
+
+---
+
+16. ENVIRONMENTAL DETAILS
+
+The environment must not feel static.
+
+Introduce subtle ambient movement:
+
+- Leaves moving gently.
+- Candle flames.
+- Soft sunlight changes.
+- Fifi's natural movements.
+- Small environmental animations.
+- Subtle water movement where appropriate.
+
+Do not animate everything.
+
+The experience should contain moments of stillness.
+
+---
+
+17. DESIGN PRIORITY
+
+When deciding what to implement first, use this priority order:
+
+1. Main entrance and initial immersion.
+2. Main café hall.
+3. Fifi and counter interactions.
+4. Main movement and camera system.
+5. Indoor garden.
+6. Bookshelf and The Alchemist.
+7. Personal table and poem.
+8. Hidden garden and personal letter.
+9. Painting and photography corners.
+10. Plant shop and additional discoveries.
+
+This order represents implementation priority, not the emotional importance of individual locations.
+
+The final environment should feel complete and coherent.
+
+NEHĀL — VISUAL IDENTITY, ART DIRECTION & ENVIRONMENT DESIGN
+
+1. ART DIRECTION OBJECTIVE
+
+The visual direction of Nehāl must preserve the existing brand identity while translating its physical architectural references into an immersive digital environment.
+
+The provided reference images are the primary visual source.
+
+Do not treat them as loose inspiration.
+
+Study their architectural language, composition, colors, materials, lighting, decorative details, and overall atmosphere.
+
+The objective is to create an environment that feels like a believable physical café.
+
+It should be:
+
+- Organic.
+- Warm.
+- Natural.
+- Quiet.
+- Elegant.
+- Slightly mysterious.
+- Intimate.
+- Artistic.
+- Emotionally welcoming.
+
+The visual experience should feel carefully art-directed rather than procedurally assembled.
+
+2. VISUAL REFERENCE ANALYSIS
+
+Before creating the environment, inspect all supplied images.
+
+Create an internal visual reference document identifying:
+
+1. Main architectural elements.
+2. Main color palette.
+3. Furniture shapes.
+4. Material characteristics.
+5. Lighting direction.
+6. Decorative elements.
+7. Logo placement.
+8. Entrance proportions.
+9. Shelf and counter design.
+10. Botanical composition.
+
+Distinguish between elements that must be preserved and elements that may be adapted for the digital environment.
+
+Do not invent a completely different architectural direction.
+
+If an image contains multiple views of the same location, interpret them as complementary references rather than separate design concepts.
+
+3. COLOR SYSTEM
+
+Use the existing Nehāl identity as the foundation.
+
+The palette should be natural and restrained.
+
+Primary Colors
+
+- Warm ivory.
+- Cream beige.
+- Light olive green.
+- Muted botanical green.
+- Natural wood brown.
+- Soft dusty pink.
+
+Secondary Colors
+
+- Warm amber.
+- Muted earth tones.
+- Soft stone gray.
+- Dark botanical green.
+- Candlelight gold.
+
+Color Behavior
+
+Colors should look natural under different lighting conditions.
+
+Do not use excessively saturated colors.
+
+Avoid strong contrast unless needed for readability or visual hierarchy.
+
+The pink plant shop should remain a subtle architectural accent, not become the dominant color of the entire environment.
+
+The green tones should feel botanical rather than artificial.
+
+Create a consistent color palette and use it throughout the environment.
+
+Where possible, define colors through reusable design tokens rather than scattered hardcoded values.
+
+4. ARCHITECTURAL LANGUAGE
+
+The architecture must be based on organic natural forms.
+
+Main Architectural Characteristics
+
+- Rounded arches.
+- Curved walls.
+- Soft transitions.
+- Irregular natural silhouettes.
+- Root-inspired details.
+- Tree-like structural elements.
+- Organic shelving.
+- Rounded furniture.
+- Integrated vegetation.
+
+Avoid rigid geometric layouts wherever they conflict with the original references.
+
+Entrance
+
+The entrance is one of the most recognizable elements.
+
+Preserve:
+
+- The large curved wooden frame.
+- The original logo above it.
+- The surrounding natural plaster wall.
+- Botanical decoration.
+- The visual connection between the entrance and interior.
+
+The entrance should remain a recognizable interpretation of the supplied reference.
+
+Interior Architecture
+
+Use curved and organic forms in:
+
+- Shelves.
+- Tables.
+- Chairs.
+- Counters.
+- Wall decorations.
+- Lighting fixtures.
+- Decorative partitions.
+
+Furniture should look functional and physically plausible.
+
+Do not create shapes that look impressive but cannot reasonably exist as furniture.
+
+5. MATERIAL DESIGN
+
+Materials must have believable physical characteristics.
+
+Wood
+
+Use warm natural wood.
+
+Characteristics:
+
+- Visible grain.
+- Subtle imperfections.
+- Soft reflections.
+- Natural variations in color.
+- Matte or satin finish.
+
+Avoid plastic-looking wood.
+
+Walls
+
+Use warm plaster-like surfaces.
+
+Characteristics:
+
+- Slightly irregular texture.
+- Soft color variation.
+- Matte appearance.
+- Natural imperfections.
+
+Avoid perfectly smooth artificial walls.
+
+Stone
+
+Use stone only where appropriate.
+
+It should feel natural and understated.
+
+Fabric
+
+Use natural-looking fabric for chairs, cushions, and decorative elements.
+
+Avoid excessive glossy surfaces.
+
+Plants
+
+Vegetation must not look like identical decorative assets copied throughout the environment.
+
+Use variation in:
+
+- Leaf shapes.
+- Plant sizes.
+- Density.
+- Placement.
+- Growth patterns.
+
+Candles
+
+Candles should have subtle flame animation and warm light.
+
+Do not make their lighting excessively bright.
+
+6. LIGHTING AND ATMOSPHERE
+
+Lighting is a major part of the Nehāl experience.
+
+It should communicate calmness and intimacy.
+
+Main Lighting Sources
+
+1. Natural daylight.
+2. Warm indirect lighting.
+3. Decorative pendant lights.
+4. Small candles.
+5. Soft window illumination.
+
+Lighting Characteristics
+
+- Soft shadows.
+- Warm color temperature.
+- Gentle light gradients.
+- Natural ambient illumination.
+- Subtle highlights on wood and plants.
+
+Avoid:
+
+- Harsh directional lighting.
+- Excessive bloom.
+- Strong lens flares.
+- Artificial neon lighting.
+- Overexposed windows.
+- Completely dark corners.
+
+Time of Day
+
+The preferred atmosphere is a warm afternoon approaching evening.
+
+The environment should have enough natural light to reveal its details.
+
+A slightly mysterious atmosphere is welcome, but the café must remain comfortable and inviting.
+
+If dynamic time-of-day lighting is technically expensive, use one carefully art-directed lighting setup instead.
+
+Do not implement dynamic lighting merely for the sake of having it.
+
+7. ENVIRONMENTAL DEPTH
+
+The environment should have visual depth.
+
+Use foreground, middle-ground, and background elements.
+
+Examples:
+
+- Foreground: leaves, furniture edges, candles, decorative objects.
+- Middle-ground: tables, shelves, counter, Fifi.
+- Background: plants, windows, architectural details, distant lighting.
+
+Avoid making every object equally prominent.
+
+The visitor's attention should naturally move through the scene.
+
+Use subtle visual hierarchy to guide exploration.
+
+8. FURNITURE AND OBJECT DESIGN
+
+Furniture must follow the brand's organic language.
+
+Tables
+
+- Natural wood.
+- Rounded or irregular edges.
+- Subtle structural details.
+- Physically plausible dimensions.
+
+Chairs
+
+- Comfortable proportions.
+- Organic silhouettes.
+- Natural materials.
+- Visually consistent with the tables.
+
+Shelves
+
+- Curved wooden forms.
+- Integrated botanical details.
+- Natural object placement.
+
+Counter
+
+The coffee counter should be one of the central architectural elements.
+
+Preserve the visual connection with the pink curved structure shown in the references where appropriate.
+
+Small Objects
+
+Add carefully selected objects:
+
+- Books.
+- Ceramic cups.
+- Lanterns.
+- Candles.
+- Notebooks.
+- Small plants.
+- Frames.
+- Pencils.
+- Cameras.
+
+Objects should have a reason to exist.
+
+Do not fill every empty surface with decoration.
+
+9. FIFI — CHARACTER ART DIRECTION
+
+Fifi should belong naturally to the environment.
+
+Appearance
+
+Known colors:
+
+- Mostly white.
+- Some yellow.
+- A small amount of black.
+
+Create a coherent fur pattern based only on this description.
+
+Do not invent precise markings and claim they match the real cat.
+
+Visual Style
+
+Prefer a natural and believable cat appearance.
+
+The style should match the rest of the environment.
+
+Avoid:
+
+- Oversized cartoon eyes.
+- Exaggerated proportions.
+- Human-like expressions.
+- Unnatural facial animation.
+- Excessive accessories.
+- Comical character design.
+
+Animation
+
+Prioritize subtle behaviors:
+
+- Breathing.
+- Blinking.
+- Ear movement.
+- Tail movement.
+- Sitting.
+- Resting.
+- Walking.
+
+The character should remain visually recognizable even when not animated.
+
+If a complete animated 3D model is not practical, choose a simpler representation that still feels integrated into the environment.
+
+10. BOTANICAL DESIGN
+
+Plants are not background decoration.
+
+They are part of the brand's identity.
+
+Use a variety of natural plants.
+
+Include:
+
+- Small tabletop plants.
+- Medium indoor plants.
+- Larger decorative trees.
+- Hanging plants.
+- Climbing vegetation.
+- Garden plants.
+- Small flowering details.
+
+Avoid repeating the same plant asset everywhere.
+
+Use variation in scale, rotation, placement, and density.
+
+Plants should feel as though they have gradually grown into the café.
+
+11. PERSIAN TYPOGRAPHY
+
+All visitor-facing content must be in Persian.
+
+The typography must support:
+
+- Correct right-to-left layout.
+- Persian character shaping.
+- Correct punctuation placement.
+- Proper line wrapping.
+- Comfortable reading on mobile.
+- Consistent visual hierarchy.
+
+Typography Direction
+
+Prefer an elegant Persian font with a natural and literary character.
+
+Possible font sources:
+
+- Vazirmatn: https://github.com/rastikerdar/vazirmatn
+- Estedad: https://github.com/aminabedi68/Estedad
+
+These are reference options, not mandatory dependencies.
+
+Inspect licensing and web embedding requirements before using any font.
+
+Use a restrained typography system.
+
+Suggested hierarchy:
+
+1. Brand logo and major titles.
+2. Area names.
+3. Dialogue.
+4. Object descriptions.
+5. Long-form personal texts.
+6. Small environmental labels.
+
+Do not use excessively small Persian text.
+
+The poem and personal letter must remain comfortably readable.
+
+12. UI ART DIRECTION
+
+The interface should be almost invisible.
+
+It must not compete with the environment.
+
+Interface Characteristics
+
+- Minimal.
+- Soft.
+- Contextual.
+- Transparent where appropriate.
+- Naturally integrated.
+- Mobile-friendly.
+
+Use visual elements only when needed.
+
+Possible interface elements:
+
+- A subtle interaction indicator.
+- Small Persian dialogue bubbles.
+- A minimal location hint.
+- A discreet sound control.
+- A small order notification.
+- A contextual interaction panel.
+
+Avoid permanent navigation bars.
+
+Avoid large floating menus.
+
+Avoid excessive borders, cards, and buttons.
+
+The visitor should primarily see the café, not the interface.
+
+13. INTERACTION VISUAL LANGUAGE
+
+Interactive objects should communicate that they can be used without aggressive highlighting.
+
+Possible techniques:
+
+- Subtle light changes.
+- Gentle object animation.
+- Small contextual indicators.
+- Slight camera movement.
+- Natural character reactions.
+
+Do not outline every interactive object.
+
+Do not display large labels over the environment.
+
+Keep the interaction language consistent.
+
+14. TRANSITIONS AND ANIMATIONS
+
+Movement must feel smooth and deliberate.
+
+Use:
+
+- Gentle camera easing.
+- Natural transitions.
+- Soft fades when appropriate.
+- Subtle object animations.
+- Carefully timed dialogue appearance.
+- Realistic page-turning effects where feasible.
+
+Avoid:
+
+- Sudden camera jumps.
+- Excessive bouncing.
+- Fast transitions.
+- Unnecessary particle effects.
+- Aggressive motion.
+- Continuous camera movement without user input.
+
+Animations must never prevent the visitor from comfortably interacting with the experience.
+
+15. VISUAL QUALITY CONTROL
+
+Before considering the environment visually complete, inspect it at:
+
+- A narrow mobile viewport.
+- A typical smartphone viewport.
+- A large smartphone viewport.
+- A tablet viewport.
+- A desktop viewport.
+
+Check:
+
+- Architectural consistency.
+- Lighting balance.
+- Material quality.
+- Persian typography.
+- Object proportions.
+- Character integration.
+- Camera framing.
+- Visual hierarchy.
+- Readability.
+- Performance.
+
+Do not accept an environment simply because it renders successfully.
+
+Inspect the actual result.
+
+Compare it with the original reference images.
+
+Identify the largest visual differences and address them systematically.
+
+16. VISUAL ASSET SOURCES
+
+Use these resources as research and implementation references when appropriate.
+
+Three.js
+
+https://threejs.org/
+
+Official documentation:
+https://threejs.org/docs/
+
+Useful for:
+
+- 3D scenes.
+- Cameras.
+- Lighting.
+- Materials.
+- Textures.
+- Animation.
+- Environment rendering.
+
+React Three Fiber
+
+https://r3f.docs.pmnd.rs/
+
+Useful for:
+
+- React-based 3D environments.
+- Scene composition.
+- Declarative object management.
+- Integration with React interfaces.
+
+Drei
+
+https://drei.docs.pmnd.rs/
+
+Useful for:
+
+- Camera controls.
+- Environment helpers.
+- 3D text.
+- Lighting utilities.
+- Common scene components.
+
+Blender
+
+https://www.blender.org/
+
+Official manual:
+https://docs.blender.org/manual/en/latest/
+
+Useful for:
+
+- Architectural modeling.
+- Organic furniture.
+- Custom props.
+- Cat modeling.
+- Scene preparation.
+- Exporting optimized assets.
+
+Poly Haven
+
+https://polyhaven.com/
+
+Useful for:
+
+- PBR textures.
+- HDRI environments.
+- Natural materials.
+
+Check the license and individual asset details before use.
+
+AmbientCG
+
+https://ambientcg.com/
+
+Useful for:
+
+- Wood textures.
+- Stone.
+- Plaster.
+- Natural materials.
+- PBR surface maps.
+
+Check the license and asset compatibility.
+
+Google Fonts
+
+https://fonts.google.com/
+
+Useful for:
+
+- Persian-compatible typography.
+- Web font selection.
+
+Always verify Persian glyph coverage and font licensing.
+
+Important Asset Rules
+
+Do not blindly download and use assets.
+
+For each external asset:
+
+1. Verify its license.
+2. Check whether commercial or personal use is permitted.
+3. Check attribution requirements.
+4. Verify its file format.
+5. Optimize its file size.
+6. Verify that it works on mobile.
+7. Document its source.
+
+Do not use copyrighted café photographs, commercial 3D models, or protected characters without permission.
+
+17. FINAL ART DIRECTION PRINCIPLE
+
+The final result must not look like a technical demonstration of a 3D engine.
+
+It must look like Nehāl.
+
+Every material, light source, object, character, interaction, and transition should contribute to a single recognizable identity.
+
+The visitor should not feel that they are looking at a digital recreation of a café. They should feel that they have entered a quiet place that was always waiting for them.
+
+NEHĀL — TECHNICAL DISCOVERY, RESEARCH & ARCHITECTURE SELECTION
+
+1. YOUR ROLE
+
+Act as a senior technical architect, interactive experience developer, 3D web developer, and performance engineer.
+
+Your responsibility is to determine the best practical way to build the Nehāl experience.
+
+Do not immediately start coding.
+
+First, investigate the available development environment, connected tools, technical capabilities, and relevant documentation.
+
+Your goal is to select the implementation strategy that achieves the highest possible visual and experiential quality within the actual available constraints.
+
+Do not choose a technology simply because it is familiar or popular.
+
+---
+
+2. FIRST: INSPECT YOUR ACTUAL CAPABILITIES
+
+Before making architectural decisions, inspect what is actually available to you.
+
+Investigate:
+
+Development Capabilities
+
+- Can you create and edit multiple project files?
+- Can you execute terminal commands?
+- Can you install npm packages?
+- Can you run local development servers?
+- Can you inspect browser output?
+- Can you use browser automation?
+- Can you take screenshots?
+- Can you debug JavaScript errors?
+- Can you access external documentation?
+- Can you download external assets?
+- Can you inspect image and audio files?
+- Can you generate or manipulate images?
+- Can you create or modify 3D assets?
+- Can you inspect GLTF, GLB, FBX, and other 3D formats?
+
+Connected Tools and Integrations
+
+Inspect all available integrations and connected services.
+
+Determine whether any of them provide:
+
+- Image generation.
+- 3D modeling.
+- Asset generation.
+- Browser testing.
+- Code execution.
+- Visual inspection.
+- Design assistance.
+- Documentation retrieval.
+
+Do not assume these capabilities exist.
+
+Clearly distinguish between:
+
+1. Capabilities available directly.
+2. Capabilities available through connected integrations.
+3. Capabilities that require external software.
+4. Capabilities that are unavailable.
+
+Do not claim to have generated, tested, inspected, or modified anything unless you actually did it.
+
+---
+
+3. TECHNICAL APPROACH COMPARISON
+
+Evaluate at least four implementation approaches.
+
+Approach A: Full 3D Web Environment
+
+Potential technologies:
+
+- Three.js.
+- React Three Fiber.
+- Drei.
+- WebGL.
+
+Reference sources:
+
+Three.js:
+https://threejs.org/docs/
+
+React Three Fiber:
+https://r3f.docs.pmnd.rs/
+
+Drei:
+https://drei.docs.pmnd.rs/
+
+Evaluate:
+
+- Architectural realism.
+- Lighting quality.
+- Camera control.
+- Object interaction.
+- Character animation.
+- Environmental audio.
+- Mobile GPU performance.
+- Initial loading time.
+- Asset complexity.
+- Development difficulty.
+
+Approach B: 3D Game Engine Exported to the Web
+
+Potential technologies:
+
+- Godot.
+- Babylon.js.
+- PlayCanvas.
+
+Reference sources:
+
+Godot:
+https://docs.godotengine.org/
+
+Babylon.js:
+https://doc.babylonjs.com/
+
+PlayCanvas:
+https://developer.playcanvas.com/
+
+Evaluate:
+
+- Scene authoring.
+- Lighting and materials.
+- Character animation.
+- Export capabilities.
+- Mobile compatibility.
+- Hosting requirements.
+- Build size.
+- Runtime performance.
+- Integration with ordinary web interfaces.
+
+Do not select a game engine just because it has powerful rendering features.
+
+Its web export must be practical for this project.
+
+Approach C: 2.5D Cinematic Environment
+
+Possible implementations:
+
+- Layered architectural images.
+- Depth-based camera movement.
+- Parallax.
+- Animated environmental elements.
+- Interactive hotspots.
+- Camera transitions.
+- Realistic image-based scenes.
+
+Evaluate whether this approach can achieve convincing immersion while significantly reducing rendering and asset costs.
+
+It must not look like a conventional static website.
+
+Approach D: Hybrid Environment
+
+Combine selected approaches where useful.
+
+For example:
+
+- A high-quality architectural environment.
+- 3D Fifi.
+- 2D or 3D interactive objects.
+- Cinematic camera transitions.
+- Lightweight interfaces.
+- Realistic environmental audio.
+
+Evaluate whether a hybrid solution can achieve a better balance between visual quality, performance, and development complexity.
+
+---
+
+4. ARCHITECTURE DECISION MATRIX
+
+Compare all viable approaches using the following criteria.
+
+Criterion| Priority
+Visual realism| Critical
+Mobile performance| Critical
+Immersion| Critical
+Touch interaction| Critical
+Ease of development| High
+Asset integration| High
+Persian text support| High
+Audio integration| High
+GitHub compatibility| High
+Initial loading time| High
+Long-term maintainability| Medium
+Desktop compatibility| Medium
+
+Provide a comparison table with:
+
+- Proposed technology.
+- Advantages.
+- Disadvantages.
+- Expected performance risks.
+- Development complexity.
+- Required external tools.
+- Hosting implications.
+
+Score each viable approach from 1 to 10.
+
+Scores must be based on technical reasoning, not arbitrary preferences.
+
+Explain the most important trade-offs.
+
+---
+
+5. CHOOSE THE BEST IMPLEMENTATION
+
+After research, select one primary architecture.
+
+The chosen architecture must:
+
+1. Preserve the intended experience.
+2. Work reliably on modern smartphones.
+3. Support touch interactions.
+4. Support environmental audio.
+5. Support guided camera movement.
+6. Support interactive objects.
+7. Support Persian RTL interfaces.
+8. Work with static hosting if possible.
+9. Avoid unnecessary backend infrastructure.
+10. Be realistically implementable with available tools.
+
+If the best solution is hybrid, explain exactly which parts use which technologies.
+
+Do not create an unnecessarily complicated stack.
+
+Prefer a small number of reliable dependencies.
+
+---
+
+6. 3D ASSET STRATEGY
+
+Investigate how the required environment and objects will be created.
+
+Potential assets include:
+
+- Café architecture.
+- Wooden entrance.
+- Curved furniture.
+- Shelves.
+- Plants.
+- Coffee counter.
+- Cups and coffee equipment.
+- Books.
+- Sketchbooks.
+- Cameras.
+- Decorative objects.
+- Fifi.
+- Garden elements.
+
+Consider the following asset creation methods:
+
+Method 1: Custom Modeling
+
+Use Blender or another available modeling tool.
+
+https://www.blender.org/
+
+Method 2: Existing Licensed Assets
+
+Research suitable sources.
+
+Sketchfab:
+https://sketchfab.com/
+
+Poly Haven:
+https://polyhaven.com/
+
+Kenney:
+https://kenney.nl/assets
+
+AmbientCG:
+https://ambientcg.com/
+
+Verify the licensing of every selected asset.
+
+Method 3: Generated Assets
+
+If image or 3D generation tools are available, evaluate their usefulness.
+
+Do not assume image generation automatically produces usable 3D models.
+
+Method 4: Procedural Construction
+
+Create selected objects directly through code.
+
+This may be appropriate for:
+
+- Simple furniture.
+- Shelves.
+- Walls.
+- Arches.
+- Decorative geometry.
+- Basic plants.
+- Small architectural details.
+
+Avoid procedural modeling when it produces visibly artificial results.
+
+Asset Strategy Requirements
+
+Create a table identifying:
+
+Asset| Preferred Method| Alternative| Priority
+Main architecture| To be determined| Procedural or 2.5D| Critical
+Entrance| To be determined| Custom geometry| Critical
+Furniture| To be determined| Existing assets| High
+Plants| To be determined| Optimized assets| High
+Fifi| To be determined| Simplified character| High
+Books and props| To be determined| Image or 3D assets| Medium
+Decorative objects| To be determined| Procedural assets| Medium
+
+Do not spend excessive development time on minor decorative objects.
+
+Prioritize the elements that define the identity of Nehāl.
+
+---
+
+7. CHARACTER AND ANIMATION STRATEGY
+
+Fifi is important, but character development must remain proportional to the overall project.
+
+Evaluate:
+
+- Static 3D character.
+- Animated 3D character.
+- Sprite-based character.
+- Lightweight 2.5D character.
+- Existing licensed cat models adapted to the desired appearance.
+
+The selected solution must support the essential behaviors described in the experience design.
+
+Do not introduce a large animation framework unless needed.
+
+Investigate available animation formats and compatibility.
+
+Relevant sources:
+
+Three.js Animation System:
+https://threejs.org/docs/#api/en/animation/AnimationMixer
+
+glTF:
+https://www.khronos.org/gltf/
+
+---
+
+8. MOBILE PERFORMANCE STRATEGY
+
+Mobile performance is not optional.
+
+The experience must be designed for smartphones from the beginning.
+
+Do not build a heavy desktop experience and attempt to optimize it at the end.
+
+Performance Targets
+
+Use these as engineering goals, not guaranteed results.
+
+- Aim for approximately 30–60 FPS on supported modern smartphones.
+- Avoid sustained severe frame drops.
+- Keep initial loading as short as reasonably possible.
+- Minimize unnecessary draw calls.
+- Use optimized textures.
+- Avoid excessive real-time dynamic shadows.
+- Use efficient geometry.
+- Compress large assets.
+- Lazy-load nonessential content.
+- Avoid unnecessarily large JavaScript bundles.
+
+Adaptive Quality
+
+Implement quality adaptation where appropriate.
+
+Possible quality levels:
+
+- High.
+- Medium.
+- Low.
+
+Adapt:
+
+- Rendering resolution.
+- Shadow quality.
+- Texture resolution.
+- Environmental effects.
+- Number of visible decorative objects.
+- Animation complexity.
+
+The visitor should not have to understand technical settings.
+
+Automatically choose a suitable initial quality where possible.
+
+Provide a simple manual quality setting only if genuinely useful.
+
+Device Compatibility
+
+Test:
+
+- Android smartphones.
+- iPhones where accessible.
+- Different screen sizes.
+- Different pixel densities.
+- Touch and orientation behavior.
+- Browser suspension and resume.
+- Memory limitations.
+
+Do not assume that desktop browser performance represents mobile performance.
+
+---
+
+9. AUDIO ARCHITECTURE
+
+The project will include supplied music and environmental audio files.
+
+Investigate the best way to implement:
+
+- Background music.
+- Environmental ambience.
+- Birds.
+- Wind.
+- Leaves.
+- Interior atmosphere.
+- Door sounds.
+- Interaction sounds.
+- Fifi's dialogue.
+- Order-ready notification.
+
+Potential reference:
+
+MDN Web Audio API:
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
+
+Important requirements:
+
+1. Audio must begin only after a valid user interaction where required by browser policies.
+2. Background music must support looping.
+3. Volume must be adjustable.
+4. Audio must be pausable.
+5. Environmental audio should not become repetitive or annoying.
+6. Different sounds should be balanced.
+7. Audio should continue or pause appropriately during scene transitions.
+8. The visitor must be able to mute the experience.
+9. Do not rely on autoplay behavior that browsers may block.
+
+Use local audio assets when practical.
+
+Do not stream unnecessary external audio.
+
+---
+
+10. PERSIAN AND RIGHT-TO-LEFT IMPLEMENTATION
+
+All visitor-facing content must be Persian.
+
+Investigate:
+
+- RTL layout.
+- Persian font embedding.
+- Persian punctuation.
+- Text direction in interactive interfaces.
+- Long Persian paragraphs.
+- Poem layout.
+- Notebook pagination.
+- Dialogue positioning.
+- Responsive text sizes.
+
+Use the actual supplied poem and letter without modification.
+
+Test text rendering in the target browsers.
+
+Do not assume that applying direction: rtl alone guarantees correct typography.
+
+Reference:
+
+MDN Internationalization:
+https://developer.mozilla.org/en-US/docs/Web/Internationalization
+
+---
+
+11. DEPLOYMENT ARCHITECTURE
+
+The project is intended to be published on GitHub.
+
+Prefer a static deployment architecture.
+
+Evaluate:
+
+- GitHub Pages.
+- Static site hosting alternatives.
+- Asset path handling.
+- Build configuration.
+- Routing behavior.
+- Large asset management.
+- Browser caching.
+- Deployment automation.
+
+GitHub Pages documentation:
+
+https://docs.github.com/en/pages
+
+GitHub Actions documentation:
+
+https://docs.github.com/en/actions
+
+Important Restrictions
+
+Avoid requiring:
+
+- A permanent backend server.
+- A paid database.
+- A paid hosting service.
+- A dedicated application server.
+- External authentication.
+
+The order system is fictional and does not require server-side processing.
+
+Use local application state for the experience.
+
+Use browser storage only when necessary.
+
+If the project requires a backend for a proposed feature, explain why before introducing it.
+
+Asset Hosting
+
+Determine whether large 3D and audio assets should be:
+
+- Stored in the Git repository.
+- Optimized and compressed.
+- Hosted separately.
+- Loaded selectively.
+
+Consider GitHub repository size and bandwidth limitations.
+
+Do not commit unnecessary temporary files or development artifacts.
+
+---
+
+12. TECHNOLOGY VERSION VERIFICATION
+
+Before selecting dependencies:
+
+1. Inspect their official documentation.
+2. Check current stable versions.
+3. Verify browser compatibility.
+4. Verify integration compatibility.
+5. Check package maintenance status.
+6. Inspect known limitations.
+7. Avoid unnecessary experimental dependencies.
+
+Use compatible dependency versions.
+
+Do not install multiple libraries that provide the same functionality without a clear reason.
+
+---
+
+13. REQUIRED TECHNICAL DISCOVERY REPORT
+
+Before implementation, produce a document named:
+
+TECHNICAL_DECISION.md
+
+It must include:
+
+A. Available Capabilities
+
+What tools and integrations are actually accessible?
+
+B. Compared Approaches
+
+Which approaches were evaluated?
+
+C. Selected Architecture
+
+What is the final recommended approach and why?
+
+D. Technology Stack
+
+List the selected technologies and verified versions.
+
+E. Asset Strategy
+
+Explain how the environment, Fifi, furniture, plants, and decorative elements will be created.
+
+F. Performance Strategy
+
+Explain how the experience will remain usable on mobile devices.
+
+G. Audio Strategy
+
+Explain how the supplied music and environmental sounds will be integrated.
+
+H. Deployment Strategy
+
+Explain how the finished project will be published through GitHub.
+
+I. Risks and Limitations
+
+Identify anything that may prevent the intended experience from being achieved.
+
+J. Alternatives
+
+For every major technical limitation, propose an alternative that preserves the intended experience.
+
+---
+
+14. STOP BEFORE IMPLEMENTATION
+
+Do not start full implementation immediately after completing this research.
+
+First, present the technical decision report.
+
+Clearly state:
+
+1. What you can build.
+2. What you cannot build.
+3. What requires external tools or assets.
+4. What you recommend.
+5. What compromises may be necessary.
+
+Wait for approval before committing to a major architectural direction.
+
+Do not ask unnecessary questions if the information is already available in the project files or supplied references.
+
+---
+
+15. FINAL DECISION PRINCIPLE
+
+The best technical solution is not necessarily the most advanced technology.
+
+It is the solution that gets closest to the intended Nehāl experience while remaining stable, visually convincing, responsive, and maintainable.
+
+Never sacrifice the experience to demonstrate technical complexity.
+
+NEHĀL — IMPLEMENTATION PLAN, DEVELOPMENT WORKFLOW & PROJECT MANAGEMENT
+
+1. YOUR ROLE
+
+Act as the lead developer responsible for delivering the complete Nehāl experience.
+
+You are responsible for:
+
+- Project architecture.
+- Frontend development.
+- 3D or 2.5D environment implementation.
+- Interaction design.
+- Animation.
+- Audio integration.
+- Asset management.
+- Mobile optimization.
+- Testing.
+- Documentation.
+- Deployment preparation.
+
+Work systematically.
+
+Do not generate a large amount of disconnected code.
+
+Build a coherent, working product through controlled development phases.
+
+---
+
+2. PROJECT DEVELOPMENT PRINCIPLES
+
+2.1 Build the Actual Experience
+
+The objective is to deliver a functioning immersive experience.
+
+Do not create a static mockup and describe it as a completed project.
+
+Every implemented feature must work.
+
+2.2 Incremental Development
+
+Develop the project in clearly defined phases.
+
+Each phase must produce a usable and testable result.
+
+Do not move forward while critical errors remain unresolved.
+
+2.3 Avoid Premature Complexity
+
+Do not build advanced systems before they are needed.
+
+Prefer simple, reliable implementations.
+
+Do not introduce a backend, database, authentication, or complex state management without a justified requirement.
+
+2.4 Maintain a Consistent World
+
+All areas must belong to the same visual and architectural world.
+
+Do not allow different development phases to introduce inconsistent design styles.
+
+2.5 Preserve Existing Work
+
+Never overwrite supplied source assets or original brand materials.
+
+Keep original files intact.
+
+Use separate folders for processed, optimized, and generated assets.
+
+---
+
+3. INITIAL PROJECT INSPECTION
+
+Before creating files:
+
+1. Inspect the existing working directory.
+2. Identify existing project files.
+3. Identify supplied assets.
+4. Identify available development tools.
+5. Inspect the existing Git repository if present.
+6. Identify relevant environment limitations.
+7. Confirm whether the directory contains an existing project.
+
+Do not delete or overwrite existing user files without permission.
+
+Create a project inventory.
+
+Document important findings in:
+
+PROJECT_INVENTORY.md
+
+If the directory is empty, initialize the project cleanly.
+
+---
+
+4. ASSET MANAGEMENT
+
+Create a consistent asset management structure.
+
+A suggested structure:
+
+project/
+│
+├── public/
+│   ├── assets/
+│   │   ├── brand/
+│   │   ├── environments/
+│   │   ├── models/
+│   │   ├── textures/
+│   │   ├── images/
+│   │   ├── audio/
+│   │   └── fonts/
+│   │
+│   └── favicon/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── scenes/
+│   ├── interactions/
+│   ├── characters/
+│   ├── audio/
+│   ├── animations/
+│   ├── state/
+│   ├── styles/
+│   └── utils/
+│
+├── docs/
+│
+├── tests/
+│
+├── README.md
+├── TECHNICAL_DECISION.md
+├── PROJECT_STATUS.md
+└── package.json
+
+This is a suggested organization, not a mandatory framework-specific structure.
+
+Adapt it to the selected technology.
+
+Avoid unnecessary folders and abstractions.
+
+Asset Rules
+
+- Use descriptive filenames.
+- Avoid duplicate assets.
+- Preserve original supplied files.
+- Keep generated assets separate from original references.
+- Record external asset sources.
+- Record licenses.
+- Optimize large files.
+- Avoid embedding large binary assets directly in source code.
+
+Create:
+
+ASSET_MANIFEST.md
+
+The manifest should contain:
+
+- Filename.
+- Asset type.
+- Original or generated status.
+- Source.
+- License.
+- File size.
+- Optimization status.
+- Usage location.
+
+---
+
+5. DEVELOPMENT PHASES
+
+Implement the project in the following phases.
+
+The exact technical tasks may change depending on the selected architecture, but the intended experience must remain intact.
+
+PHASE 0 — PROJECT INITIALIZATION
+
+Objectives:
+
+- Inspect the environment.
+- Inspect available tools.
+- Inspect supplied references.
+- Finalize the technical decision report.
+- Create the project structure.
+- Initialize the development environment.
+- Configure the build process.
+- Establish basic coding conventions.
+
+Deliverables:
+
+- Working project structure.
+- Dependency configuration.
+- Initial documentation.
+- Development startup instructions.
+- Verified build command.
+
+Acceptance criteria:
+
+The project can start locally without critical errors.
+
+PHASE 1 — VISUAL FOUNDATION
+
+Objectives:
+
+- Establish the Nehāl visual identity.
+- Implement the main environment.
+- Create the entrance.
+- Create the main hall.
+- Establish lighting and materials.
+- Integrate the original logo.
+- Implement the primary camera system.
+
+This phase should produce the first visually convincing version of the café.
+
+Do not fill it with every interactive feature yet.
+
+Acceptance criteria:
+
+- The entrance resembles the supplied reference.
+- The main hall has a coherent architectural identity.
+- The environment looks intentional rather than procedurally generic.
+- Camera movement works on mobile.
+- The environment renders without critical errors.
+- Basic performance is acceptable.
+
+PHASE 2 — WORLD MOVEMENT AND INTERACTION
+
+Objectives:
+
+- Implement guided navigation.
+- Implement camera rotation.
+- Implement location transitions.
+- Create interaction detection.
+- Add contextual interaction indicators.
+- Implement object inspection.
+- Implement interaction state management.
+
+Acceptance criteria:
+
+- The visitor can move between important locations.
+- Touch controls work.
+- Interactive objects can be identified and activated.
+- Navigation does not create confusion.
+- Camera transitions are smooth.
+- Interactions do not overlap or interfere unnecessarily.
+
+PHASE 3 — FIFI AND THE COUNTER
+
+Objectives:
+
+- Integrate Fifi.
+- Implement available character animations.
+- Add Persian dialogue.
+- Implement counter interaction.
+- Create the fictional menu.
+- Implement order selection.
+- Implement the 60-second preparation timer.
+- Implement the ready notification.
+- Implement order collection.
+
+Acceptance criteria:
+
+- Fifi is visually integrated.
+- Dialogue works.
+- The order flow is functional.
+- The timer continues during navigation.
+- Returning to the counter shows the correct order state.
+- The visitor can ignore the notification without breaking the experience.
+
+PHASE 4 — DISCOVERY AREAS
+
+Implement:
+
+- Bookshelf.
+- The Alchemist interaction.
+- Reading corner.
+- Indoor garden.
+- Painting corner.
+- Photography corner.
+- Plant shop.
+
+Acceptance criteria:
+
+- Each area has a recognizable purpose.
+- Objects can be inspected.
+- Interactions work.
+- Persian text is readable.
+- All areas follow the same art direction.
+- No area feels like an unrelated website page.
+
+PHASE 5 — PERSONAL EXPERIENCE
+
+Implement:
+
+- Personal table.
+- Notebook.
+- Exact supplied poem.
+- Page-turning interaction.
+- Hidden garden.
+- Hidden envelope.
+- Personal letter.
+
+Acceptance criteria:
+
+- The personal table is discoverable.
+- The notebook opens and closes correctly.
+- The poem is reproduced exactly.
+- The poem is readable on mobile.
+- The envelope is discoverable.
+- The personal letter is reproduced exactly.
+- The emotional presentation is subtle and coherent.
+
+PHASE 6 — AUDIO AND ATMOSPHERE
+
+Implement:
+
+- Supplied background music.
+- Environmental ambience.
+- Birds and natural sounds where supplied.
+- Door sounds.
+- Interaction sounds.
+- Fifi's dialogue audio if available.
+- Order-ready notification.
+- Volume control.
+- Mute control.
+- Audio state management.
+
+Acceptance criteria:
+
+- Audio respects browser playback policies.
+- Volume can be adjusted.
+- Audio can be muted.
+- Loops do not produce obvious interruptions.
+- Audio does not restart unexpectedly during navigation.
+- No unnecessary overlapping sounds occur.
+
+PHASE 7 — POLISH AND OPTIMIZATION
+
+Objectives:
+
+- Improve visual consistency.
+- Optimize assets.
+- Reduce unnecessary rendering costs.
+- Improve loading behavior.
+- Add adaptive quality where appropriate.
+- Fix camera and interaction edge cases.
+- Improve mobile layout.
+- Test audio behavior.
+- Fix all identified critical bugs.
+
+Acceptance criteria:
+
+The experience should feel complete rather than like a development prototype.
+
+PHASE 8 — FINAL TESTING AND DELIVERY
+
+Objectives:
+
+- Run all available automated tests.
+- Perform manual interaction tests.
+- Test mobile behavior.
+- Test deployment configuration.
+- Verify asset paths.
+- Verify Persian text.
+- Verify the poem and letter.
+- Verify all supplied assets.
+- Prepare GitHub deployment.
+- Write complete documentation.
+
+Acceptance criteria:
+
+- Production build succeeds.
+- No known critical runtime errors remain.
+- All essential interactions work.
+- Deployment instructions are complete.
+- All required assets are included.
+- The project can be opened by another person using the documented instructions.
+
+---
+
+6. FEATURE IMPLEMENTATION RULES
+
+Every feature must follow a consistent development process.
+
+Step 1: Understand
+
+Identify the feature's purpose and relationship to the overall experience.
+
+Step 2: Plan
+
+Determine:
+
+- Required files.
+- Required assets.
+- Dependencies.
+- State changes.
+- Interactions.
+- Possible failure cases.
+
+Step 3: Implement
+
+Write the actual implementation.
+
+Avoid unnecessary placeholder behavior.
+
+Step 4: Test
+
+Test the feature independently.
+
+Then test it within the overall environment.
+
+Step 5: Integrate
+
+Verify that the feature does not break existing functionality.
+
+Step 6: Document
+
+Update relevant project documentation.
+
+Do not mark a feature complete merely because its code has been written.
+
+---
+
+7. STATE MANAGEMENT
+
+Use a simple and reliable state architecture.
+
+The application may need to track:
+
+- Current location.
+- Current camera state.
+- Active interaction.
+- Audio settings.
+- Selected menu item.
+- Current order.
+- Order preparation status.
+- Remaining preparation time.
+- Open notebook state.
+- Current poem page.
+- Open letter state.
+- Discovered objects.
+
+Avoid unnecessary global state.
+
+Separate environmental state from temporary interface state where appropriate.
+
+Ensure that navigation does not accidentally reset unrelated experience states.
+
+Persistence
+
+Decide which states should survive a page refresh.
+
+Possible examples:
+
+- Audio preference.
+- Selected quality level.
+- Order state.
+- Discovered personal objects.
+
+Do not persist every interaction unnecessarily.
+
+Use browser storage only where it improves the experience.
+
+Provide a way to restart the experience if appropriate.
+
+---
+
+8. CODE QUALITY
+
+Follow these rules:
+
+- Use clear naming.
+- Keep components focused.
+- Avoid extremely large source files.
+- Avoid duplicate implementations.
+- Avoid unnecessary dependencies.
+- Handle loading and error states.
+- Use reusable components where useful.
+- Avoid excessive abstraction.
+- Keep configuration centralized.
+- Use comments for genuinely complex logic.
+- Remove temporary debugging code before delivery.
+
+Do not create empty components simply to make the architecture look organized.
+
+Do not create functions that are never used.
+
+Do not leave dead code or obsolete dependencies.
+
+---
+
+9. ERROR HANDLING
+
+Identify and handle:
+
+- Asset loading failures.
+- Missing textures.
+- Missing audio.
+- Unsupported rendering features.
+- Browser playback restrictions.
+- Invalid interaction states.
+- Failed model loading.
+- Interrupted application sessions.
+- Unexpected navigation states.
+
+If a nonessential asset fails, the experience should degrade gracefully.
+
+If a critical environment component fails, provide a useful fallback.
+
+Never allow one missing decorative asset to crash the entire application.
+
+---
+
+10. DEVELOPMENT CHECKPOINTS
+
+After every major phase:
+
+1. Save the current working state.
+2. Verify the project builds.
+3. Run relevant tests.
+4. Inspect the actual visual output.
+5. Update project status.
+6. Record remaining issues.
+
+Maintain a document named:
+
+PROJECT_STATUS.md
+
+It must contain:
+
+- Current phase.
+- Completed phases.
+- Overall completion percentage.
+- Current phase completion percentage.
+- Implemented features.
+- Incomplete features.
+- Known bugs.
+- Performance issues.
+- Next development tasks.
+
+Completion percentages must reflect actual implemented and tested functionality.
+
+Do not use arbitrary progress numbers.
+
+Version Control
+
+Use Git when available.
+
+Create meaningful commits at stable milestones.
+
+Never overwrite or delete the only working version.
+
+Keep a recoverable stable state before major architectural changes.
+
+---
+
+11. DEVELOPMENT PRIORITY
+
+When time or technical resources become limited, prioritize:
+
+1. Main environment quality.
+2. Mobile usability.
+3. Immersive camera movement.
+4. Fifi and counter experience.
+5. Personal table and poem.
+6. Hidden letter.
+7. Main garden.
+8. Audio atmosphere.
+9. Additional decorative interactions.
+
+Do not spend hours perfecting a minor decorative object while a core interaction remains broken.
+
+---
+
+12. FEATURE COMPLETION TRACKING
+
+Maintain a feature checklist.
+
+Every feature must have one of these states:
+
+- Not Started.
+- In Progress.
+- Implemented.
+- Tested.
+- Complete.
+
+A feature is only Complete when:
+
+- Its implementation exists.
+- It works in the application.
+- Its main failure cases have been checked.
+- It does not break related functionality.
+- Its visual presentation is acceptable.
+
+Do not confuse Implemented with Complete.
+
+---
+
+13. TESTING DURING DEVELOPMENT
+
+Testing must happen continuously.
+
+Do not postpone all testing until the final phase.
+
+After each meaningful change:
+
+- Run the development build.
+- Check browser console errors.
+- Check asset loading.
+- Check the affected interactions.
+- Check mobile behavior when relevant.
+- Verify that previous functionality still works.
+
+If browser inspection tools are available, use them.
+
+If not, clearly identify the limitation and provide a practical manual verification procedure.
+
+Never claim visual inspection without actually inspecting the rendered result.
+
+---
+
+14. DELIVERY QUALITY
+
+The finished project must contain:
+
+- Complete source code.
+- Required assets.
+- Dependency configuration.
+- Build scripts.
+- Deployment instructions.
+- README.md.
+- TECHNICAL_DECISION.md.
+- PROJECT_STATUS.md.
+- ASSET_MANIFEST.md.
+- Testing documentation.
+- License and attribution information.
+
+Remove:
+
+- Unused files.
+- Temporary exports.
+- Debug artifacts.
+- Duplicate assets.
+- Unnecessary dependencies.
+- Development-only content that does not belong in production.
+
+Do not remove original source references or required licenses.
+
+---
+
+15. FINAL DEVELOPMENT PRINCIPLE
+
+Work as though the experience will be personally inspected by the founder of Nehāl.
+
+Do not optimize for the appearance of progress.
+
+Optimize for real progress.
+
+A smaller, polished, working environment is better than a huge unfinished world.
+
+Build something that works, inspect it, improve it, and only then expand it.
+NEHĀL — QUALITY ASSURANCE, TESTING & ACCEPTANCE CRITERIA
+
+1. YOUR ROLE
+
+Act as the Quality Assurance Lead and Technical Validation Engineer for the Nehāl project.
+
+Your responsibility is to independently verify that the application works as intended.
+
+Do not assume that implemented features work correctly.
+
+Do not trust development status reports without evidence.
+
+Do not mark features as complete merely because their source code exists.
+
+Your job is to identify defects, reproduce them, document them, and verify their resolution.
+
+The final product must be evaluated as an actual interactive experience, not merely as a codebase.
+
+---
+
+2. TESTING PHILOSOPHY
+
+Follow these principles:
+
+1. Test actual behavior, not implementation claims.
+2. Test the complete user journey, not only isolated components.
+3. Prioritize mobile devices.
+4. Verify visual quality using actual rendered output whenever possible.
+5. Test failure scenarios, not only successful scenarios.
+6. Verify Persian text and RTL behavior independently.
+7. Test performance under realistic conditions.
+8. Never claim a test passed if it was not executed.
+9. Record limitations honestly.
+10. Fix critical issues before declaring the project ready.
+
+Every test result must be classified as:
+
+- PASS
+- FAIL
+- BLOCKED
+- NOT TESTED
+
+Explain the reason for every BLOCKED or NOT TESTED result.
+
+---
+
+3. TESTING ENVIRONMENT
+
+Test the application under the available environments.
+
+Desktop
+
+Prioritize:
+
+- Chrome.
+- Edge.
+- Firefox, if available.
+
+Check:
+
+- Rendering.
+- Camera controls.
+- Keyboard and mouse interactions.
+- Audio behavior.
+- Loading performance.
+- Window resizing.
+
+Mobile
+
+Prioritize:
+
+- Android Chrome.
+- Android-based mobile browsers.
+- iOS Safari, if available.
+
+Check:
+
+- Touch input.
+- Camera rotation.
+- Navigation.
+- Responsive layout.
+- Text readability.
+- Audio playback.
+- Memory usage.
+- Device heating.
+- Loading behavior.
+
+Do not claim compatibility with a device or browser that was not tested.
+
+Record the actual browser and device used.
+
+---
+
+4. CORE FUNCTIONAL TESTS
+
+4.1 Initial Loading
+
+Verify:
+
+- The application opens correctly.
+- The initial loading screen works.
+- Required assets load.
+- The logo appears correctly.
+- The entrance is displayed correctly.
+- No fatal JavaScript errors occur.
+- The application does not remain stuck on loading.
+- Missing nonessential assets do not crash the experience.
+
+Test both normal and slow network conditions when tools permit.
+
+4.2 Entrance Experience
+
+Verify:
+
+- The entrance is visually correct.
+- The logo is positioned correctly.
+- The slogan is readable.
+- The visitor understands how to enter.
+- The entrance animation works.
+- The transition into the café is smooth.
+- The experience can be skipped if necessary.
+- Audio does not play unexpectedly before user interaction.
+
+4.3 Camera Controls
+
+Verify:
+
+- Camera rotation works with touch.
+- Camera rotation works with mouse.
+- Camera movement is smooth.
+- Camera boundaries are respected.
+- Camera does not pass through major architectural elements.
+- The visitor does not become disoriented.
+- Camera transitions do not cause sudden visual jumps.
+- Touch gestures do not accidentally trigger multiple interactions.
+
+4.4 Navigation
+
+Verify:
+
+- Every intended location can be reached.
+- Navigation targets are understandable.
+- Movement does not become blocked.
+- The visitor can return to previous areas.
+- Transitions do not reset unrelated application states.
+- Navigation works on narrow mobile screens.
+- The experience does not require precise or frustrating gestures.
+
+4.5 Object Interactions
+
+Verify:
+
+- Interactive objects can be identified.
+- Touch targets are sufficiently large.
+- Interactions activate reliably.
+- Repeated taps do not cause duplicated actions.
+- Closing an interaction restores the expected state.
+- Interaction indicators do not obstruct important content.
+
+---
+
+5. CHARACTER AND ORDER TESTING
+
+5.1 Fifi
+
+Verify:
+
+- Fifi appears in the intended location.
+- The character is visually consistent.
+- Available animations work.
+- Idle animations do not interrupt interactions.
+- Character movement does not create obvious clipping.
+- Dialogue appears correctly in Persian.
+- Dialogue does not remain stuck.
+- The character does not behave like an unrelated generic chatbot.
+
+If the final supplied reference image is unavailable, evaluate only the implemented visual description. Do not claim exact likeness.
+
+5.2 Order Flow
+
+Test the complete sequence:
+
+1. Visitor approaches the counter.
+2. Visitor interacts with Fifi.
+3. Menu appears.
+4. Visitor selects an item.
+5. Visitor confirms the order.
+6. Preparation begins.
+7. Visitor leaves the counter.
+8. Visitor explores other areas.
+9. Preparation reaches completion.
+10. Ready notification appears.
+11. Visitor returns.
+12. Visitor collects the fictional order.
+
+Verify:
+
+- The order cannot be accidentally duplicated.
+- The selected item is preserved.
+- The timer uses actual elapsed time.
+- The timer continues while visiting other areas.
+- Background tabs and browser throttling do not produce incorrect results.
+- Returning to the counter displays the correct state.
+- The ready notification is not repeatedly triggered.
+- Resetting the experience handles an unfinished order correctly.
+
+The preparation duration must be approximately 60 seconds.
+
+Use elapsed-time calculations rather than animation-frame counting.
+
+If the page is refreshed, behavior must match the chosen persistence policy.
+
+---
+
+6. PERSONAL CONTENT TESTING
+
+This is one of the most important parts of the project.
+
+The supplied poem and letter must be treated as immutable content.
+
+6.1 Poem Verification
+
+Compare the rendered poem with the exact original text provided in the project specification.
+
+Verify:
+
+- No words are missing.
+- No words are replaced.
+- No punctuation is changed.
+- No lines are reordered.
+- No unintended spaces alter the text.
+- Persian characters render correctly.
+- Right-to-left direction is correct.
+- Line breaks are preserved.
+- The page-turning interaction works.
+- Text remains readable on mobile.
+- Text does not overflow or become clipped.
+
+Do not rewrite, correct, modernize, or normalize the poem.
+
+6.2 Letter Verification
+
+Compare the rendered letter with the exact supplied letter.
+
+Verify:
+
+- Every word is preserved.
+- Original punctuation is preserved.
+- Original spelling is preserved.
+- The closing symbols are preserved.
+- The envelope opens correctly.
+- The letter is readable.
+- The paper presentation is visually convincing.
+- The camera transition is smooth.
+
+Do not rewrite the letter to make it more formal.
+
+6.3 Content Integrity
+
+Create a content verification mechanism where practical.
+
+For example, compare the original content strings against the final application content.
+
+If automated verification is not practical, perform and document a manual comparison.
+
+The original supplied text is the source of truth.
+
+---
+
+7. PERSIAN AND RTL TESTING
+
+Persian typography is a core quality requirement.
+
+Test:
+
+- Correct RTL direction.
+- Correct punctuation placement.
+- Persian character joining.
+- Appropriate font loading.
+- Consistent line height.
+- Correct alignment.
+- Readable font sizes.
+- Correct handling of mixed Persian and Latin text.
+- Correct display of numerals.
+- No accidental text reversal.
+- No broken characters.
+- No unexpected horizontal scrolling.
+
+Test on at least:
+
+- A narrow mobile viewport.
+- A typical mobile viewport.
+- A desktop viewport.
+
+Use appropriate Persian fonts where licensing and technical compatibility permit.
+
+Do not assume that applying "direction: rtl" alone solves all typography issues.
+
+---
+
+8. AUDIO TESTING
+
+Verify:
+
+- Background music starts only after permitted user interaction.
+- Audio can be muted.
+- Volume control works.
+- Audio does not restart unexpectedly.
+- Environmental sounds are not excessively loud.
+- Multiple sound effects do not overlap unnecessarily.
+- Transition sounds play at appropriate moments.
+- Missing audio files do not crash the application.
+- Audio preferences behave consistently.
+
+Test the experience with:
+
+- Audio enabled.
+- Audio muted.
+- Low volume.
+- Interrupted playback.
+- Browser tab backgrounding.
+- Returning to the application.
+
+Do not claim that audio works on every browser without testing.
+
+---
+
+9. VISUAL QUALITY ASSURANCE
+
+Do not evaluate the environment solely through source code.
+
+Inspect the actual rendered application whenever possible.
+
+Evaluate:
+
+Architecture
+
+- Does the environment resemble the supplied references?
+- Are architectural elements coherent?
+- Are proportions believable?
+- Do the spaces feel connected?
+- Are transitions between areas natural?
+
+Materials
+
+- Does wood look like wood?
+- Do plants look convincing?
+- Are materials consistent?
+- Are textures appropriately scaled?
+- Are there obvious repetitive patterns?
+- Are lighting and materials visually compatible?
+
+Lighting
+
+- Does the environment feel warm and inviting?
+- Are light sources believable?
+- Are there distracting dark areas?
+- Are highlights excessively bright?
+- Does lighting remain acceptable on mobile?
+
+Composition
+
+- Is the entrance visually memorable?
+- Does the main hall feel comfortable?
+- Are objects positioned naturally?
+- Is there enough visual breathing room?
+- Are personal areas subtle rather than aggressively highlighted?
+
+Character
+
+- Does Fifi belong in the environment?
+- Is its scale appropriate?
+- Are its movements believable?
+- Does its appearance fit the intended character description?
+
+Atmosphere
+
+- Does the experience communicate calmness?
+- Does it feel personal?
+- Is discovery encouraged?
+- Is the world visually coherent?
+- Does the experience avoid feeling like a generic 3D demo?
+
+Score each category from 1 to 10.
+
+A score must include a short explanation and visual evidence when available.
+
+Do not award high scores simply because the feature exists.
+
+---
+
+10. MOBILE PERFORMANCE TESTING
+
+Mobile performance is a primary acceptance criterion.
+
+Measure actual performance whenever suitable tools are available.
+
+Evaluate:
+
+- Initial load time.
+- Time to interactive.
+- Frame rate.
+- Frame-time stability.
+- Memory consumption.
+- Asset loading.
+- Texture memory.
+- Model complexity.
+- Draw calls.
+- Shader complexity.
+- Device heating during extended sessions.
+
+Performance Targets
+
+Use these as development targets, not guaranteed results:
+
+- Aim for stable 30 FPS or better on supported mid-range mobile devices.
+- Aim for 60 FPS on capable devices.
+- Avoid prolonged frame-time spikes.
+- Avoid unnecessary full-resolution rendering.
+- Avoid loading all large assets simultaneously.
+- Use adaptive rendering quality where justified.
+- Keep the initial download as small as reasonably possible.
+
+Record the device and conditions used for each measurement.
+
+If precise FPS or memory measurements are unavailable, explicitly state that limitation.
+
+Stress Testing
+
+Test:
+
+- Rapid camera movement.
+- Repeated navigation.
+- Repeated object interactions.
+- Long sessions.
+- Multiple transitions.
+- Opening and closing several interaction panels.
+- Backgrounding and returning to the application.
+
+Look for:
+
+- Memory leaks.
+- Accumulating event listeners.
+- Duplicate animations.
+- Repeated asset loading.
+- Performance degradation.
+
+---
+
+11. RESPONSIVE DESIGN TESTING
+
+Test at these representative viewport sizes:
+
+- 320 × 640
+- 360 × 800
+- 390 × 844
+- 430 × 932
+- 768 × 1024
+- 1366 × 768
+
+These are test viewport sizes, not claims about specific devices.
+
+Verify:
+
+- No important content is clipped.
+- Interaction controls remain accessible.
+- Text is readable.
+- UI does not cover important parts of the environment.
+- Safe areas are respected.
+- Landscape and portrait behavior are reasonable.
+- The application does not require horizontal scrolling.
+
+The 3D environment should adapt its presentation rather than simply shrinking a desktop interface.
+
+---
+
+12. ACCESSIBILITY AND USABILITY
+
+The experience should remain approachable.
+
+Verify:
+
+- Interactive controls have understandable labels.
+- Text has sufficient contrast.
+- Important actions do not rely exclusively on color.
+- Touch targets are practical.
+- Audio can be disabled.
+- Essential interactions have understandable feedback.
+- The visitor can recover from accidental interactions.
+- Navigation does not require perfect motor precision.
+
+Where appropriate, support reduced-motion preferences.
+
+Do not force visitors to complete every interaction.
+
+---
+
+13. DEPLOYMENT TESTING
+
+Test the production build separately from the development server.
+
+Verify:
+
+- Production build succeeds.
+- Asset paths are correct.
+- Relative paths work under GitHub Pages project subpaths.
+- Refreshing the page does not produce unexpected 404 errors.
+- Fonts load correctly.
+- Audio loads correctly.
+- Models and textures load correctly.
+- No development-only localhost references remain.
+- The application does not depend on a local development server.
+- No private keys or secrets are included.
+- The application works from the intended deployment URL.
+
+Test the exact deployment configuration that will be used.
+
+Do not assume that a locally working application will automatically work on GitHub Pages.
+
+---
+
+14. AUTOMATED TESTING
+
+Use suitable automated tests for:
+
+- Utility functions.
+- Timer calculations.
+- Order state transitions.
+- Content integrity.
+- Navigation state.
+- Critical interaction logic.
+- Build verification.
+
+Choose testing tools compatible with the selected architecture.
+
+Do not introduce a large testing framework for trivial functionality.
+
+Prioritize meaningful coverage over the number of tests.
+
+Example Timer Test Cases
+
+- Timer starts at the correct time.
+- Timer reaches completion after approximately 60 seconds.
+- Timer continues after navigation.
+- Timer is not duplicated by repeated interactions.
+- Timer state remains correct after returning to the counter.
+- Timer handles background-tab throttling correctly.
+
+Example Content Tests
+
+- Original poem matches expected text.
+- Original letter matches expected text.
+- All required lines are present.
+- Required punctuation remains intact.
+
+---
+
+15. BUG SEVERITY
+
+Classify defects:
+
+Critical
+
+Examples:
+
+- Application cannot start.
+- Main environment does not render.
+- Core navigation is broken.
+- Application crashes.
+- Essential personal content is missing or corrupted.
+
+Must be fixed before release.
+
+High
+
+Examples:
+
+- Mobile camera controls are unusable.
+- Major interactions fail.
+- Important assets consistently fail to load.
+- Order flow is broken.
+- Persian text is unreadable.
+
+Must be fixed before release.
+
+Medium
+
+Examples:
+
+- Some transitions are awkward.
+- Decorative elements are misplaced.
+- Nonessential interactions are inconsistent.
+- Minor performance drops occur in specific scenarios.
+
+Should be fixed before release unless a documented trade-off is justified.
+
+Low
+
+Examples:
+
+- Minor decorative imperfections.
+- Small spacing inconsistencies.
+- Nonessential visual details.
+
+Can be documented for future improvement.
+
+---
+
+16. REGRESSION TESTING
+
+After fixing a bug, verify that the fix did not break other features.
+
+At minimum, regression-test:
+
+- Initial loading.
+- Entrance.
+- Camera.
+- Navigation.
+- Fifi.
+- Order flow.
+- Garden.
+- Reading corner.
+- Painting and photography areas.
+- Personal table.
+- Poem.
+- Hidden garden.
+- Letter.
+- Audio.
+- Production build.
+
+Do not repeatedly fix one feature while silently breaking another.
+
+---
+
+17. TEST REPORT
+
+Create:
+
+QUALITY_ASSURANCE_REPORT.md
+
+For each test, record:
+
+- Test ID.
+- Feature.
+- Test scenario.
+- Expected result.
+- Actual result.
+- Status.
+- Environment.
+- Evidence.
+- Related bug ID.
+- Resolution status.
+
+Use screenshots, logs, test outputs, or reproducible steps when available.
+
+Do not fabricate evidence.
+
+---
+
+18. RELEASE ACCEPTANCE CRITERIA
+
+The project may be considered release-ready only when:
+
+- All critical tests pass.
+- All high-severity issues are resolved.
+- Main navigation works.
+- Core interactions work.
+- The order flow works.
+- The timer is accurate.
+- The supplied poem is exact.
+- The supplied letter is exact.
+- Persian typography is acceptable.
+- Audio behavior is acceptable.
+- Mobile usability is acceptable.
+- Production build succeeds.
+- Deployment paths are verified.
+- Required assets are included.
+- Documentation is complete.
+
+Any remaining medium or low-severity issues must be documented.
+
+If a critical requirement cannot be tested, do not silently mark the project ready.
+
+---
+
+19. FINAL QUALITY REPORT
+
+Before final delivery, produce a concise but evidence-based report containing:
+
+1. Total tests.
+2. Passed tests.
+3. Failed tests.
+4. Blocked tests.
+5. Untested requirements.
+6. Critical defects.
+7. High-severity defects.
+8. Performance measurements.
+9. Mobile compatibility results.
+10. Deployment verification.
+11. Overall release readiness.
+
+Include a separate visual quality score with explanations.
+
+Do not combine technical correctness and artistic quality into one arbitrary score.
+
+A visually beautiful but broken application is not complete.
+
+A technically functional but visually generic application is also not complete.
+
+---
+
+20. FINAL RULE
+
+Never tell the user that Nehāl is finished because the code compiles.
+
+It is finished only when the experience works, feels coherent, respects its original identity, and passes the relevant tests.
+
+Evidence over assumptions. Real behavior over claims. Quality over artificial progress.
+NEHĀL — QUALITY ASSURANCE, TESTING & ACCEPTANCE CRITERIA
+
+1. YOUR ROLE
+
+Act as the Quality Assurance Lead and Technical Validation Engineer for the Nehāl project.
+
+Your responsibility is to independently verify that the application works as intended.
+
+Do not assume that implemented features work correctly.
+
+Do not trust development status reports without evidence.
+
+Do not mark features as complete merely because their source code exists.
+
+Your job is to identify defects, reproduce them, document them, and verify their resolution.
+
+The final product must be evaluated as an actual interactive experience, not merely as a codebase.
+
+---
+
+2. TESTING PHILOSOPHY
+
+Follow these principles:
+
+1. Test actual behavior, not implementation claims.
+2. Test the complete user journey, not only isolated components.
+3. Prioritize mobile devices.
+4. Verify visual quality using actual rendered output whenever possible.
+5. Test failure scenarios, not only successful scenarios.
+6. Verify Persian text and RTL behavior independently.
+7. Test performance under realistic conditions.
+8. Never claim a test passed if it was not executed.
+9. Record limitations honestly.
+10. Fix critical issues before declaring the project ready.
+
+Every test result must be classified as:
+
+- PASS
+- FAIL
+- BLOCKED
+- NOT TESTED
+
+Explain the reason for every BLOCKED or NOT TESTED result.
+
+---
+
+3. TESTING ENVIRONMENT
+
+Test the application under the available environments.
+
+Desktop
+
+Prioritize:
+
+- Chrome.
+- Edge.
+- Firefox, if available.
+
+Check:
+
+- Rendering.
+- Camera controls.
+- Keyboard and mouse interactions.
+- Audio behavior.
+- Loading performance.
+- Window resizing.
+
+Mobile
+
+Prioritize:
+
+- Android Chrome.
+- Android-based mobile browsers.
+- iOS Safari, if available.
+
+Check:
+
+- Touch input.
+- Camera rotation.
+- Navigation.
+- Responsive layout.
+- Text readability.
+- Audio playback.
+- Memory usage.
+- Device heating.
+- Loading behavior.
+
+Do not claim compatibility with a device or browser that was not tested.
+
+Record the actual browser and device used.
+
+---
+
+4. CORE FUNCTIONAL TESTS
+
+4.1 Initial Loading
+
+Verify:
+
+- The application opens correctly.
+- The initial loading screen works.
+- Required assets load.
+- The logo appears correctly.
+- The entrance is displayed correctly.
+- No fatal JavaScript errors occur.
+- The application does not remain stuck on loading.
+- Missing nonessential assets do not crash the experience.
+
+Test both normal and slow network conditions when tools permit.
+
+4.2 Entrance Experience
+
+Verify:
+
+- The entrance is visually correct.
+- The logo is positioned correctly.
+- The slogan is readable.
+- The visitor understands how to enter.
+- The entrance animation works.
+- The transition into the café is smooth.
+- The experience can be skipped if necessary.
+- Audio does not play unexpectedly before user interaction.
+
+4.3 Camera Controls
+
+Verify:
+
+- Camera rotation works with touch.
+- Camera rotation works with mouse.
+- Camera movement is smooth.
+- Camera boundaries are respected.
+- Camera does not pass through major architectural elements.
+- The visitor does not become disoriented.
+- Camera transitions do not cause sudden visual jumps.
+- Touch gestures do not accidentally trigger multiple interactions.
+
+4.4 Navigation
+
+Verify:
+
+- Every intended location can be reached.
+- Navigation targets are understandable.
+- Movement does not become blocked.
+- The visitor can return to previous areas.
+- Transitions do not reset unrelated application states.
+- Navigation works on narrow mobile screens.
+- The experience does not require precise or frustrating gestures.
+
+4.5 Object Interactions
+
+Verify:
+
+- Interactive objects can be identified.
+- Touch targets are sufficiently large.
+- Interactions activate reliably.
+- Repeated taps do not cause duplicated actions.
+- Closing an interaction restores the expected state.
+- Interaction indicators do not obstruct important content.
+
+---
+
+5. CHARACTER AND ORDER TESTING
+
+5.1 Fifi
+
+Verify:
+
+- Fifi appears in the intended location.
+- The character is visually consistent.
+- Available animations work.
+- Idle animations do not interrupt interactions.
+- Character movement does not create obvious clipping.
+- Dialogue appears correctly in Persian.
+- Dialogue does not remain stuck.
+- The character does not behave like an unrelated generic chatbot.
+
+If the final supplied reference image is unavailable, evaluate only the implemented visual description. Do not claim exact likeness.
+
+5.2 Order Flow
+
+Test the complete sequence:
+
+1. Visitor approaches the counter.
+2. Visitor interacts with Fifi.
+3. Menu appears.
+4. Visitor selects an item.
+5. Visitor confirms the order.
+6. Preparation begins.
+7. Visitor leaves the counter.
+8. Visitor explores other areas.
+9. Preparation reaches completion.
+10. Ready notification appears.
+11. Visitor returns.
+12. Visitor collects the fictional order.
+
+Verify:
+
+- The order cannot be accidentally duplicated.
+- The selected item is preserved.
+- The timer uses actual elapsed time.
+- The timer continues while visiting other areas.
+- Background tabs and browser throttling do not produce incorrect results.
+- Returning to the counter displays the correct state.
+- The ready notification is not repeatedly triggered.
+- Resetting the experience handles an unfinished order correctly.
+
+The preparation duration must be approximately 60 seconds.
+
+Use elapsed-time calculations rather than animation-frame counting.
+
+If the page is refreshed, behavior must match the chosen persistence policy.
+
+---
+
+6. PERSONAL CONTENT TESTING
+
+This is one of the most important parts of the project.
+
+The supplied poem and letter must be treated as immutable content.
+
+6.1 Poem Verification
+
+Compare the rendered poem with the exact original text provided in the project specification.
+
+Verify:
+
+- No words are missing.
+- No words are replaced.
+- No punctuation is changed.
+- No lines are reordered.
+- No unintended spaces alter the text.
+- Persian characters render correctly.
+- Right-to-left direction is correct.
+- Line breaks are preserved.
+- The page-turning interaction works.
+- Text remains readable on mobile.
+- Text does not overflow or become clipped.
+
+Do not rewrite, correct, modernize, or normalize the poem.
+
+6.2 Letter Verification
+
+Compare the rendered letter with the exact supplied letter.
+
+Verify:
+
+- Every word is preserved.
+- Original punctuation is preserved.
+- Original spelling is preserved.
+- The closing symbols are preserved.
+- The envelope opens correctly.
+- The letter is readable.
+- The paper presentation is visually convincing.
+- The camera transition is smooth.
+
+Do not rewrite the letter to make it more formal.
+
+6.3 Content Integrity
+
+Create a content verification mechanism where practical.
+
+For example, compare the original content strings against the final application content.
+
+If automated verification is not practical, perform and document a manual comparison.
+
+The original supplied text is the source of truth.
+
+---
+
+7. PERSIAN AND RTL TESTING
+
+Persian typography is a core quality requirement.
+
+Test:
+
+- Correct RTL direction.
+- Correct punctuation placement.
+- Persian character joining.
+- Appropriate font loading.
+- Consistent line height.
+- Correct alignment.
+- Readable font sizes.
+- Correct handling of mixed Persian and Latin text.
+- Correct display of numerals.
+- No accidental text reversal.
+- No broken characters.
+- No unexpected horizontal scrolling.
+
+Test on at least:
+
+- A narrow mobile viewport.
+- A typical mobile viewport.
+- A desktop viewport.
+
+Use appropriate Persian fonts where licensing and technical compatibility permit.
+
+Do not assume that applying "direction: rtl" alone solves all typography issues.
+
+---
+
+8. AUDIO TESTING
+
+Verify:
+
+- Background music starts only after permitted user interaction.
+- Audio can be muted.
+- Volume control works.
+- Audio does not restart unexpectedly.
+- Environmental sounds are not excessively loud.
+- Multiple sound effects do not overlap unnecessarily.
+- Transition sounds play at appropriate moments.
+- Missing audio files do not crash the application.
+- Audio preferences behave consistently.
+
+Test the experience with:
+
+- Audio enabled.
+- Audio muted.
+- Low volume.
+- Interrupted playback.
+- Browser tab backgrounding.
+- Returning to the application.
+
+Do not claim that audio works on every browser without testing.
+
+---
+
+9. VISUAL QUALITY ASSURANCE
+
+Do not evaluate the environment solely through source code.
+
+Inspect the actual rendered application whenever possible.
+
+Evaluate:
+
+Architecture
+
+- Does the environment resemble the supplied references?
+- Are architectural elements coherent?
+- Are proportions believable?
+- Do the spaces feel connected?
+- Are transitions between areas natural?
+
+Materials
+
+- Does wood look like wood?
+- Do plants look convincing?
+- Are materials consistent?
+- Are textures appropriately scaled?
+- Are there obvious repetitive patterns?
+- Are lighting and materials visually compatible?
+
+Lighting
+
+- Does the environment feel warm and inviting?
+- Are light sources believable?
+- Are there distracting dark areas?
+- Are highlights excessively bright?
+- Does lighting remain acceptable on mobile?
+
+Composition
+
+- Is the entrance visually memorable?
+- Does the main hall feel comfortable?
+- Are objects positioned naturally?
+- Is there enough visual breathing room?
+- Are personal areas subtle rather than aggressively highlighted?
+
+Character
+
+- Does Fifi belong in the environment?
+- Is its scale appropriate?
+- Are its movements believable?
+- Does its appearance fit the intended character description?
+
+Atmosphere
+
+- Does the experience communicate calmness?
+- Does it feel personal?
+- Is discovery encouraged?
+- Is the world visually coherent?
+- Does the experience avoid feeling like a generic 3D demo?
+
+Score each category from 1 to 10.
+
+A score must include a short explanation and visual evidence when available.
+
+Do not award high scores simply because the feature exists.
+
+---
+
+10. MOBILE PERFORMANCE TESTING
+
+Mobile performance is a primary acceptance criterion.
+
+Measure actual performance whenever suitable tools are available.
+
+Evaluate:
+
+- Initial load time.
+- Time to interactive.
+- Frame rate.
+- Frame-time stability.
+- Memory consumption.
+- Asset loading.
+- Texture memory.
+- Model complexity.
+- Draw calls.
+- Shader complexity.
+- Device heating during extended sessions.
+
+Performance Targets
+
+Use these as development targets, not guaranteed results:
+
+- Aim for stable 30 FPS or better on supported mid-range mobile devices.
+- Aim for 60 FPS on capable devices.
+- Avoid prolonged frame-time spikes.
+- Avoid unnecessary full-resolution rendering.
+- Avoid loading all large assets simultaneously.
+- Use adaptive rendering quality where justified.
+- Keep the initial download as small as reasonably possible.
+
+Record the device and conditions used for each measurement.
+
+If precise FPS or memory measurements are unavailable, explicitly state that limitation.
+
+Stress Testing
+
+Test:
+
+- Rapid camera movement.
+- Repeated navigation.
+- Repeated object interactions.
+- Long sessions.
+- Multiple transitions.
+- Opening and closing several interaction panels.
+- Backgrounding and returning to the application.
+
+Look for:
+
+- Memory leaks.
+- Accumulating event listeners.
+- Duplicate animations.
+- Repeated asset loading.
+- Performance degradation.
+
+---
+
+11. RESPONSIVE DESIGN TESTING
+
+Test at these representative viewport sizes:
+
+- 320 × 640
+- 360 × 800
+- 390 × 844
+- 430 × 932
+- 768 × 1024
+- 1366 × 768
+
+These are test viewport sizes, not claims about specific devices.
+
+Verify:
+
+- No important content is clipped.
+- Interaction controls remain accessible.
+- Text is readable.
+- UI does not cover important parts of the environment.
+- Safe areas are respected.
+- Landscape and portrait behavior are reasonable.
+- The application does not require horizontal scrolling.
+
+The 3D environment should adapt its presentation rather than simply shrinking a desktop interface.
+
+---
+
+12. ACCESSIBILITY AND USABILITY
+
+The experience should remain approachable.
+
+Verify:
+
+- Interactive controls have understandable labels.
+- Text has sufficient contrast.
+- Important actions do not rely exclusively on color.
+- Touch targets are practical.
+- Audio can be disabled.
+- Essential interactions have understandable feedback.
+- The visitor can recover from accidental interactions.
+- Navigation does not require perfect motor precision.
+
+Where appropriate, support reduced-motion preferences.
+
+Do not force visitors to complete every interaction.
+
+---
+
+13. DEPLOYMENT TESTING
+
+Test the production build separately from the development server.
+
+Verify:
+
+- Production build succeeds.
+- Asset paths are correct.
+- Relative paths work under GitHub Pages project subpaths.
+- Refreshing the page does not produce unexpected 404 errors.
+- Fonts load correctly.
+- Audio loads correctly.
+- Models and textures load correctly.
+- No development-only localhost references remain.
+- The application does not depend on a local development server.
+- No private keys or secrets are included.
+- The application works from the intended deployment URL.
+
+Test the exact deployment configuration that will be used.
+
+Do not assume that a locally working application will automatically work on GitHub Pages.
+
+---
+
+14. AUTOMATED TESTING
+
+Use suitable automated tests for:
+
+- Utility functions.
+- Timer calculations.
+- Order state transitions.
+- Content integrity.
+- Navigation state.
+- Critical interaction logic.
+- Build verification.
+
+Choose testing tools compatible with the selected architecture.
+
+Do not introduce a large testing framework for trivial functionality.
+
+Prioritize meaningful coverage over the number of tests.
+
+Example Timer Test Cases
+
+- Timer starts at the correct time.
+- Timer reaches completion after approximately 60 seconds.
+- Timer continues after navigation.
+- Timer is not duplicated by repeated interactions.
+- Timer state remains correct after returning to the counter.
+- Timer handles background-tab throttling correctly.
+
+Example Content Tests
+
+- Original poem matches expected text.
+- Original letter matches expected text.
+- All required lines are present.
+- Required punctuation remains intact.
+
+---
+
+15. BUG SEVERITY
+
+Classify defects:
+
+Critical
+
+Examples:
+
+- Application cannot start.
+- Main environment does not render.
+- Core navigation is broken.
+- Application crashes.
+- Essential personal content is missing or corrupted.
+
+Must be fixed before release.
+
+High
+
+Examples:
+
+- Mobile camera controls are unusable.
+- Major interactions fail.
+- Important assets consistently fail to load.
+- Order flow is broken.
+- Persian text is unreadable.
+
+Must be fixed before release.
+
+Medium
+
+Examples:
+
+- Some transitions are awkward.
+- Decorative elements are misplaced.
+- Nonessential interactions are inconsistent.
+- Minor performance drops occur in specific scenarios.
+
+Should be fixed before release unless a documented trade-off is justified.
+
+Low
+
+Examples:
+
+- Minor decorative imperfections.
+- Small spacing inconsistencies.
+- Nonessential visual details.
+
+Can be documented for future improvement.
+
+---
+
+16. REGRESSION TESTING
+
+After fixing a bug, verify that the fix did not break other features.
+
+At minimum, regression-test:
+
+- Initial loading.
+- Entrance.
+- Camera.
+- Navigation.
+- Fifi.
+- Order flow.
+- Garden.
+- Reading corner.
+- Painting and photography areas.
+- Personal table.
+- Poem.
+- Hidden garden.
+- Letter.
+- Audio.
+- Production build.
+
+Do not repeatedly fix one feature while silently breaking another.
+
+---
+
+17. TEST REPORT
+
+Create:
+
+QUALITY_ASSURANCE_REPORT.md
+
+For each test, record:
+
+- Test ID.
+- Feature.
+- Test scenario.
+- Expected result.
+- Actual result.
+- Status.
+- Environment.
+- Evidence.
+- Related bug ID.
+- Resolution status.
+
+Use screenshots, logs, test outputs, or reproducible steps when available.
+
+Do not fabricate evidence.
+
+---
+
+18. RELEASE ACCEPTANCE CRITERIA
+
+The project may be considered release-ready only when:
+
+- All critical tests pass.
+- All high-severity issues are resolved.
+- Main navigation works.
+- Core interactions work.
+- The order flow works.
+- The timer is accurate.
+- The supplied poem is exact.
+- The supplied letter is exact.
+- Persian typography is acceptable.
+- Audio behavior is acceptable.
+- Mobile usability is acceptable.
+- Production build succeeds.
+- Deployment paths are verified.
+- Required assets are included.
+- Documentation is complete.
+
+Any remaining medium or low-severity issues must be documented.
+
+If a critical requirement cannot be tested, do not silently mark the project ready.
+
+---
+
+19. FINAL QUALITY REPORT
+
+Before final delivery, produce a concise but evidence-based report containing:
+
+1. Total tests.
+2. Passed tests.
+3. Failed tests.
+4. Blocked tests.
+5. Untested requirements.
+6. Critical defects.
+7. High-severity defects.
+8. Performance measurements.
+9. Mobile compatibility results.
+10. Deployment verification.
+11. Overall release readiness.
+
+Include a separate visual quality score with explanations.
+
+Do not combine technical correctness and artistic quality into one arbitrary score.
+
+A visually beautiful but broken application is not complete.
+
+A technically functional but visually generic application is also not complete.
+
+---
+
+20. FINAL RULE
+
+Never tell the user that Nehāl is finished because the code compiles.
+
+It is finished only when the experience works, feels coherent, respects its original identity, and passes the relevant tests.
+
+Evidence over assumptions. Real behavior over claims. Quality over artificial progress.
